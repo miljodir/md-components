@@ -63,6 +63,10 @@ jobs:
             echo "type=skip" >> $GITHUB_OUTPUT
           fi
 
+      - name: Install dependencies
+        if: steps.bump.outputs.type != 'skip'
+        run: npm ci --prefix ../..
+
       - name: Apply version bump
         if: steps.bump.outputs.type != 'skip'
         run: |
@@ -79,10 +83,6 @@ jobs:
         env:
           VERSION_BUMP: ${{ steps.bump.outputs.type }}
           NODE_AUTH_TOKEN: ${{ secrets.NPM_STAGE_TOKEN }}
-
-      - name: Install dependencies
-        if: steps.bump.outputs.type != 'skip'
-        run: npm install
 
       - name: Build
         if: steps.bump.outputs.type != 'skip'
