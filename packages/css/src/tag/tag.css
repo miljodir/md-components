@@ -42,7 +42,7 @@
 
 .md-tag.md-tag-theme--primary.md-tag-type--outline{
   border-color: var(--md-color-border-tertiary);
-  background-color: var(--md-color-surface-primary-tinted);
+  background-color: var(--md-color-surface-primary);
   color: var(--md-color-text-primary);
 }
 
@@ -61,7 +61,7 @@
 
 .md-tag.md-tag-theme--secondary.md-tag-type--outline {
   border-color: var(--md-color-surface-secondary-border);
-  background-color: var(--md-color-surface-secondary-dark);
+  background-color: var(--md-color-surface-secondary);
   color: var(--md-color-text-primary);
 }
 
@@ -80,7 +80,7 @@
 
 .md-tag.md-tag-theme--success.md-tag-type--outline {
   border-color: var(--md-color-attention-success-border);
-  background-color: var(--md-color-attention-success-surface-tinted);
+  background-color: var(--md-color-attention-success-surface);
   color: var(--md-color-text-primary);
 } 
 
@@ -99,7 +99,7 @@
 
 .md-tag.md-tag-theme--warning.md-tag-type--outline {
   border-color: var(--md-color-attention-warning-border);
-  background-color: var(--md-color-attention-warning-surface-tinted);
+  background-color: var(--md-color-attention-warning-surface);
   color: var(--md-color-text-primary);
 }
   
@@ -137,6 +137,6 @@
 
 .md-tag.md-tag-theme--error.md-tag-type--outline {
   border-color: var(--md-color-attention-error-border);
-  background-color: var(--md-color-attention-error-surface);
+  background-color: var(--md-color-attention-error-secondary-hover);
   color: var(--md-color-text-primary);
 }
