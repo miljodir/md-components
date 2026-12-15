@@ -18,7 +18,7 @@ See [Storybook](https://miljodir.github.io/md-components) for examples and more 
   />
   <label class="md-radiobutton__label" for="{radioGroupId}">
     <span class="md-radiobutton__check-area">
-      <span class="md-radiobutton__selected-dot" />
+      <span class="md-radiobutton__selected-dot"></span>
     </span>
     {label}
   </label>
