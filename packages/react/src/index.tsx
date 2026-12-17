@@ -2,6 +2,7 @@ import MdAccordion, { type MdAccordionProps } from './accordion/MdAccordion';
 import MdAccordionItem, { type MdAccordionItemProps } from './accordion/MdAccordionItem';
 import MdBadge from './badge/MdBadge';
 import MdButton, { type MdButtonProps } from './button/MdButton';
+import MdDivider from './divider/MdDivider';
 import MdFilterChip, { type MdFilterChipProps } from './chips/MdFilterChip';
 import MdInputChip, { type MdInputChipProps } from './chips/MdInputChip';
 import MdDescriptionList, { MdDescriptionListItem } from './descriptionList/MdDescriptionList';
@@ -172,8 +173,8 @@ import MdSkipToMainContent, { type MdSkipToMainContentProps } from './skipToMain
 import MdStep, { type MdStepProps } from './stepper/MdStep';
 import MdStepper, { type MdStepperProps } from './stepper/MdStepper';
 import MdTab, { type MdTabProps } from './tabs/MdTab';
-import MdTabTitle, { type MdTabTitleProps } from './tabs/MdTabTitle';
 import MdTabs, { type MdTabsProps } from './tabs/MdTabs';
+import MdTabTitle, { type MdTabTitleProps } from './tabs/MdTabTitle';
 import MdTag, { type MdTagProps } from './tag/MdTag';
 import MdTile, { type MdTileProps } from './tiles/MdTile';
 import MdTileVertical, { type MdTileVerticalProps } from './tiles/MdTileVertical';
@@ -182,10 +183,12 @@ import MdTooltip, { type MdTooltipProps } from './tooltip/MdTooltip';
 import MdClickOutsideWrapper, { type MdClickOutsideWrapperProps } from './utils/MdClickOutsideWrapper';
 
 export type { MdBadgeProps } from './badge/MdBadge';
+export type { MdDividerProps } from './divider/MdDivider';
 
 export {
   MdBadge,
   MdButton,
+  MdDivider,
   MdIconButton,
   MdCheckbox,
   MdCheckboxGroup,
