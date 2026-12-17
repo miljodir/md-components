@@ -9,10 +9,9 @@ export interface MdDividerProps extends React.HTMLAttributes<HTMLHRElement> {
 
 export const MdDivider: React.FC<MdDividerProps> = ({
   theme = 'secondary',
+  className,
   ...otherProps
 }: MdDividerProps) => {
-
-
   const classNames = classnames(
     'md-divider',
     {
@@ -20,12 +19,15 @@ export const MdDivider: React.FC<MdDividerProps> = ({
       'md-divider--secondary': theme === 'secondary',
       'md-divider--tertiary': theme === 'tertiary',
     },
-    otherProps.className,
+    className,
   );
 
-
-  return ( 
-    <hr className={classNames} aria-hidden="true" />
+  return (
+    <hr
+      {...otherProps}
+      className={classNames}
+      aria-hidden="true"
+    />
   );
 };
 
