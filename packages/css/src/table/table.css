@@ -123,10 +123,6 @@
   cursor: pointer;
 }
 
-.md-table__sort-button:hover {
-  text-decoration: underline;
-}
-
 .md-table__sort-button:focus-visible {
   outline: var(--md-size-3) var(--md-color-focus-outer) solid;
   outline-offset: var(--md-size-3);
