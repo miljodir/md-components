@@ -4,7 +4,6 @@ import React, { useState } from 'react';
 import Readme from '../../packages/css/src/table/README.md';
 import { MdTable } from '../../packages/react/src/table/MdTable';
 import { MdTableBody } from '../../packages/react/src/table/MdTableBody';
-import { MdTableCaption } from '../../packages/react/src/table/MdTableCaption';
 import { MdTableCell } from '../../packages/react/src/table/MdTableCell';
 import { MdTableContainer } from '../../packages/react/src/table/MdTableContainer';
 import { MdTableHead } from '../../packages/react/src/table/MdTableHead';
@@ -34,7 +33,7 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "`import { MdTableContainer, MdTable, MdTableCaption, MdTableHead, MdTableBody, MdTableRow, MdTableHeaderCell, MdTableCell } from '@miljodirektoratet/md-react'`",
+          "`import { MdTableContainer, MdTable, MdTableHead, MdTableBody, MdTableRow, MdTableHeaderCell, MdTableCell } from '@miljodirektoratet/md-react'`",
       },
     },
   },
@@ -69,34 +68,24 @@ export default {
         defaultValue: { summary: 'true' },
       },
     },
-    horizontalScroll: {
-      description:
-        'Scroll horizontally when the table is wider than the available space (`horizontalScroll` on `MdTableContainer`)',
+    maxWidth: {
+      description: 'Maximum width of the scroll container (`maxWidth` on `MdTableContainer`)',
       table: {
-        type: {
-          summary: 'boolean',
-        },
-        defaultValue: { summary: 'false' },
+        type: { summary: 'string | number' },
+        defaultValue: { summary: '100%' },
       },
-      control: { type: 'boolean' },
+      control: { type: 'text' },
     },
-    cellBorders: {
-      description: 'Borders around individual cells (`bordered` on `MdTableCell` and `MdTableHeaderCell`)',
+    maxHeight: {
+      description: 'Maximum height of the scroll container (`maxHeight` on `MdTableContainer`)',
+      table: { type: { summary: 'string | number' } },
+      control: { type: 'text' },
+    },
+    stickyHeader: {
+      description: 'Keep the header visible while scrolling (`sticky` on `MdTableHead`)',
       table: {
-        type: {
-          summary: 'boolean',
-        },
+        type: { summary: 'boolean' },
         defaultValue: { summary: 'false' },
-      },
-      control: { type: 'boolean' },
-    },
-    rowBorders: {
-      description: 'Bottom border on rows (`bordered` on `MdTableRow`)',
-      table: {
-        type: {
-          summary: 'boolean',
-        },
-        defaultValue: { summary: 'true' },
       },
       control: { type: 'boolean' },
     },
@@ -140,9 +129,9 @@ interface TableArgs {
   sortable?: boolean;
   striped?: boolean;
   bordered?: boolean;
-  horizontalScroll?: boolean;
-  cellBorders?: boolean;
-  rowBorders?: boolean;
+  maxWidth?: React.CSSProperties['maxWidth'];
+  maxHeight?: React.CSSProperties['maxHeight'];
+  stickyHeader?: boolean;
   thAlign?: 'left' | 'center' | 'right';
   tdAlign?: 'left' | 'center' | 'right';
 }
@@ -156,8 +145,6 @@ const rows = [
     largestMunicipality: 'Kristiansand',
     coastal: 'Ja',
     municipalities: 25,
-    area: 16434,
-    population: 319000,
   },
   {
     county: 'Innlandet',
@@ -167,8 +154,6 @@ const rows = [
     largestMunicipality: 'Ringsaker',
     coastal: 'Nei',
     municipalities: 46,
-    area: 52072,
-    population: 374000,
   },
   {
     county: 'Nordland',
@@ -178,8 +163,6 @@ const rows = [
     largestMunicipality: 'Bodø',
     coastal: 'Ja',
     municipalities: 41,
-    area: 38154,
-    population: 243000,
   },
   {
     county: 'Trøndelag',
@@ -189,8 +172,6 @@ const rows = [
     largestMunicipality: 'Trondheim',
     coastal: 'Ja',
     municipalities: 38,
-    area: 42201,
-    population: 478000,
   },
   {
     county: 'Vestland',
@@ -200,16 +181,8 @@ const rows = [
     largestMunicipality: 'Bergen',
     coastal: 'Ja',
     municipalities: 43,
-    area: 33870,
-    population: 650000,
   },
-].map(row => {
-  return {
-    ...row,
-    density: row.population / row.area,
-    perMunicipality: Math.round(row.population / row.municipalities),
-  };
-});
+];
 
 type Row = (typeof rows)[number];
 
@@ -221,10 +194,6 @@ const columns: { key: keyof Row; label: string }[] = [
   { key: 'largestMunicipality', label: 'Største kommune' },
   { key: 'coastal', label: 'Kystfylke' },
   { key: 'municipalities', label: 'Antall kommuner' },
-  { key: 'area', label: 'Areal (km²)' },
-  { key: 'population', label: 'Folketall' },
-  { key: 'density', label: 'Innbyggere per km²' },
-  { key: 'perMunicipality', label: 'Innbyggere per kommune' },
 ];
 
 const formatValue = (value: string | number) => {
@@ -258,19 +227,12 @@ export const Table = (args: TableArgs) => {
       : rows;
 
   const table = (
-    <MdTable theme={args.theme} striped={args.striped} bordered={args.bordered}>
-      <MdTableCaption id="table-caption">Fylker</MdTableCaption>
-      <MdTableHead>
-        <MdTableRow bordered={args.rowBorders}>
+    <MdTable theme={args.theme} striped={args.striped} bordered={args.bordered} aria-labelledby="table-title">
+      <MdTableHead sticky={args.stickyHeader}>
+        <MdTableRow>
           {columns.map(column => {
             return (
-              <MdTableHeaderCell
-                key={column.key}
-                bordered={args.cellBorders}
-                scope="col"
-                alignment={args.thAlign}
-                sorting={sortingFor(column.key)}
-              >
+              <MdTableHeaderCell key={column.key} scope="col" alignment={args.thAlign} sorting={sortingFor(column.key)}>
                 {column.label}
               </MdTableHeaderCell>
             );
@@ -280,14 +242,14 @@ export const Table = (args: TableArgs) => {
       <MdTableBody>
         {sortedRows.map(row => {
           return (
-            <MdTableRow key={row.county} bordered={args.rowBorders}>
+            <MdTableRow key={row.county}>
               {columns.map((column, index) => {
                 return index === 0 ? (
-                  <MdTableHeaderCell key={column.key} scope="row" bordered={args.cellBorders} alignment={args.thAlign}>
+                  <MdTableHeaderCell key={column.key} scope="row" alignment={args.thAlign}>
                     {formatValue(row[column.key])}
                   </MdTableHeaderCell>
                 ) : (
-                  <MdTableCell key={column.key} bordered={args.cellBorders} alignment={args.tdAlign}>
+                  <MdTableCell key={column.key} alignment={args.tdAlign}>
                     {formatValue(row[column.key])}
                   </MdTableCell>
                 );
@@ -300,19 +262,22 @@ export const Table = (args: TableArgs) => {
   );
 
   return (
-    <MdTableContainer horizontalScroll={args.horizontalScroll} aria-labelledby="table-caption">
-      {table}
-    </MdTableContainer>
+    <>
+      <div id="table-title" className="md-table__caption">
+        Fylker
+      </div>
+      <MdTableContainer maxWidth={args.maxWidth} maxHeight={args.maxHeight} aria-labelledby="table-title">
+        {table}
+      </MdTableContainer>
+    </>
   );
 };
 Table.args = {
   theme: 'primary',
   sortable: false,
   striped: false,
-  bordered: false,
-  horizontalScroll: false,
-  cellBorders: false,
-  rowBorders: true,
+  bordered: true,
+  stickyHeader: false,
   thAlign: 'left',
   tdAlign: 'left',
 };

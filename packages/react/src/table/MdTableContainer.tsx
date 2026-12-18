@@ -3,31 +3,39 @@ import React from 'react';
 
 export interface MdTableContainerProps extends React.HTMLAttributes<HTMLDivElement> {
   /**
-   * Scroll horizontally when the table is wider than the container. Makes the container a focusable region,
-   * so give it an accessible name with `aria-label` or `aria-labelledby`. Defaults to `false`.
+   * Maximum width of the scroll container. Defaults to 100% of the available width.
+   * Overflow scrolls automatically in either direction. The container is a keyboard-focusable region;
+   * give it an accessible name with `aria-label` or `aria-labelledby`.
    */
-  horizontalScroll?: boolean;
+  maxWidth?: React.CSSProperties['maxWidth'];
+  /**
+   * Maximum height of the scroll container. When content exceeds this height it scrolls vertically.
+   * Without a height constraint, the container normally grows with its content.
+   */
+  maxHeight?: React.CSSProperties['maxHeight'];
 }
 
 export const MdTableContainer: React.FC<MdTableContainerProps> = ({
   className,
   children,
-  horizontalScroll = false,
+  maxWidth,
+  maxHeight,
+  style,
   ...otherProps
 }: MdTableContainerProps) => {
-  const classNames = classnames(
-    'md-table-container',
-    { 'md-table-container--horizontal-scroll': horizontalScroll },
-    className,
-  );
-
   return (
     <div
-      className={classNames}
-      role={horizontalScroll ? 'region' : undefined}
+      className={classnames('md-table-container', className)}
+      role="region"
       // Focusable so keyboard users can scroll the content
-      tabIndex={horizontalScroll ? 0 : undefined}
+      // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
+      tabIndex={0}
       {...otherProps}
+      style={{
+        ...style,
+        ...(maxWidth !== undefined && { maxWidth }),
+        ...(maxHeight !== undefined && { maxHeight }),
+      }}
     >
       {children}
     </div>

@@ -5,7 +5,6 @@ import React from 'react';
 import { describe, expect, it, vi } from 'vitest';
 import { MdTable } from '../MdTable';
 import { MdTableBody } from '../MdTableBody';
-import { MdTableCaption } from '../MdTableCaption';
 import { MdTableCell } from '../MdTableCell';
 import { MdTableContainer } from '../MdTableContainer';
 import { MdTableHead } from '../MdTableHead';
@@ -14,21 +13,27 @@ import { MdTableRow } from '../MdTableRow';
 
 const renderTable = () => {
   return render(
-    <MdTable aria-label="Fylker">
-      <MdTableCaption>Fylker</MdTableCaption>
-      <MdTableHead>
-        <MdTableRow>
-          <MdTableHeaderCell scope="col">Fylke</MdTableHeaderCell>
-          <MdTableHeaderCell scope="col">Kommuner</MdTableHeaderCell>
-        </MdTableRow>
-      </MdTableHead>
-      <MdTableBody>
-        <MdTableRow>
-          <MdTableHeaderCell scope="row">Agder</MdTableHeaderCell>
-          <MdTableCell>25</MdTableCell>
-        </MdTableRow>
-      </MdTableBody>
-    </MdTable>,
+    <>
+      <div id="table-title" className="md-table__caption">
+        Fylker
+      </div>
+      <MdTableContainer aria-labelledby="table-title">
+        <MdTable aria-labelledby="table-title">
+          <MdTableHead>
+            <MdTableRow>
+              <MdTableHeaderCell scope="col">Fylke</MdTableHeaderCell>
+              <MdTableHeaderCell scope="col">Kommuner</MdTableHeaderCell>
+            </MdTableRow>
+          </MdTableHead>
+          <MdTableBody>
+            <MdTableRow>
+              <MdTableHeaderCell scope="row">Agder</MdTableHeaderCell>
+              <MdTableCell>25</MdTableCell>
+            </MdTableRow>
+          </MdTableBody>
+        </MdTable>
+      </MdTableContainer>
+    </>,
   );
 };
 
@@ -42,7 +47,7 @@ describe('MdTable', () => {
       renderTable();
       const table = screen.getByRole('table', { name: 'Fylker' });
       expect(table.tagName).toBe('TABLE');
-      expect(within(table).getByRole('caption', { name: 'Fylker' })).toBeInTheDocument();
+      expect(screen.getByRole('region', { name: 'Fylker' })).toContainElement(table);
       expect(within(table).getAllByRole('rowgroup')).toHaveLength(2);
       expect(within(table).getAllByRole('row')).toHaveLength(2);
       expect(within(table).getByRole('columnheader', { name: 'Fylke' })).toBeInTheDocument();
@@ -55,7 +60,7 @@ describe('MdTable', () => {
       const table = screen.getByRole('table');
       const [head, body] = within(table).getAllByRole('rowgroup');
       expect(table).toHaveClass('md-table');
-      expect(screen.getByRole('caption', { name: 'Fylker' })).toHaveClass('md-table__caption');
+      expect(screen.getByText('Fylker')).toHaveClass('md-table__caption');
       expect(head.tagName).toBe('THEAD');
       expect(head).toHaveClass('md-table__head');
       expect(body.tagName).toBe('TBODY');
@@ -106,41 +111,61 @@ describe('MdTable', () => {
   });
 
   describe('MdTableContainer', () => {
-    it('is a plain, non-focusable container without horizontalScroll', () => {
+    it('is a labelled, focusable region without explicit dimensions', async () => {
+      const user = userEvent.setup();
       render(
-        <MdTableContainer data-testid="container">
+        <MdTableContainer aria-label="Fylker">
           <MdTable aria-label="Fylker" />
         </MdTableContainer>,
       );
-      const container = screen.getByTestId('container');
+      const container = screen.getByRole('region', { name: 'Fylker' });
       expect(container).toHaveClass('md-table-container');
-      expect(container).not.toHaveClass('md-table-container--horizontal-scroll');
-      expect(container).not.toHaveAttribute('tabindex');
-      expect(screen.queryByRole('region')).not.toBeInTheDocument();
+      expect(container).toHaveAttribute('tabindex', '0');
       expect(within(container).getByRole('table', { name: 'Fylker' })).toBeInTheDocument();
+      await user.tab();
+      expect(container).toHaveFocus();
     });
 
-    it('renders a focusable region around the table with horizontalScroll', () => {
+    it('applies maximum dimensions and uses the visible table title as the region and table name', () => {
       render(
-        <MdTableContainer horizontalScroll aria-labelledby="caption">
-          <MdTable>
-            <MdTableCaption id="caption">Fylker</MdTableCaption>
-          </MdTable>
-        </MdTableContainer>,
+        <>
+          <div id="table-title" className="md-table__caption">
+            Fylker
+          </div>
+          <MdTableContainer maxWidth="40rem" maxHeight={200} aria-labelledby="table-title">
+            <MdTable aria-labelledby="table-title">
+              <MdTableHead />
+            </MdTable>
+          </MdTableContainer>
+        </>,
       );
       const region = screen.getByRole('region', { name: 'Fylker' });
       expect(region.tagName).toBe('DIV');
-      expect(region).toHaveClass('md-table-container', 'md-table-container--horizontal-scroll');
-      expect(region).toHaveAttribute('tabindex', '0');
-      expect(region).not.toHaveAttribute('horizontalscroll');
+      expect(region.style.maxWidth).toBe('40rem');
+      expect(region.style.maxHeight).toBe('200px');
+      expect(region).not.toHaveAttribute('maxwidth');
+      expect(region).not.toHaveAttribute('maxheight');
       expect(within(region).getByRole('table', { name: 'Fylker' })).toBeInTheDocument();
     });
 
-    it('is reachable with keyboard with horizontalScroll', async () => {
-      const user = userEvent.setup();
-      render(<MdTableContainer horizontalScroll aria-label="Fylker" />);
-      await user.tab();
-      expect(screen.getByRole('region', { name: 'Fylker' })).toHaveFocus();
+    it('merges styles and gives explicit dimensions precedence, including zero', () => {
+      render(
+        <MdTableContainer
+          maxWidth={0}
+          maxHeight="20rem"
+          style={{ maxWidth: '30rem', maxHeight: '10rem', color: 'red' }}
+          aria-label="Fylker"
+        />,
+      );
+      const region = screen.getByRole('region', { name: 'Fylker' });
+      expect(region.style.maxWidth).toBe('0px');
+      expect(region.style.maxHeight).toBe('20rem');
+      expect(region.style.color).toBe('red');
+    });
+
+    it('preserves dimensions supplied through style when props are omitted', () => {
+      render(<MdTableContainer aria-label="Fylker" style={{ maxHeight: '10rem' }} />);
+      expect(screen.getByRole('region', { name: 'Fylker' }).style.maxHeight).toBe('10rem');
     });
 
     it('forwards attributes and merges className', () => {
@@ -148,6 +173,25 @@ describe('MdTable', () => {
       const container = screen.getByTestId('container');
       expect(container).toHaveAttribute('id', 'container');
       expect(container).toHaveClass('md-table-container', 'custom');
+    });
+  });
+
+  describe('MdTableHead', () => {
+    it('applies sticky only when requested and forwards other props', () => {
+      render(
+        <>
+          <table>
+            <MdTableHead data-testid="default-head" />
+          </table>
+          <table>
+            <MdTableHead sticky className="custom" data-testid="sticky-head" />
+          </table>
+        </>,
+      );
+      expect(screen.getByTestId('default-head')).not.toHaveClass('md-table__head--sticky');
+      const head = screen.getByTestId('sticky-head');
+      expect(head).toHaveClass('md-table__head', 'md-table__head--sticky', 'custom');
+      expect(head).not.toHaveAttribute('sticky');
     });
   });
 
@@ -255,23 +299,14 @@ describe('MdTable', () => {
       expect(screen.getByRole('table')).not.toHaveAttribute('bordered');
     });
 
-    it('has row border by default', () => {
+    it('does not add row or cell border classes', () => {
       renderTable();
       screen.getAllByRole('row').forEach(row => {
-        return expect(row).toHaveClass('md-table__row--bordered');
+        return expect(row).not.toHaveClass('md-table__row--bordered');
       });
-    });
-
-    it('removes row border when bordered is false on MdTableRow', () => {
-      renderInTable(
-        <tbody>
-          <MdTableRow bordered={false} />
-        </tbody>,
-      );
-      const row = screen.getByRole('row');
-      expect(row).toHaveClass('md-table__row');
-      expect(row).not.toHaveClass('md-table__row--bordered');
-      expect(row).not.toHaveAttribute('bordered');
+      expect(screen.getByRole('columnheader', { name: 'Fylke' })).not.toHaveClass('md-table__header-cell--bordered');
+      expect(screen.getByRole('rowheader', { name: 'Agder' })).not.toHaveClass('md-table__header-cell--bordered');
+      expect(screen.getByRole('cell', { name: '25' })).not.toHaveClass('md-table__cell--bordered');
     });
   });
 
@@ -282,17 +317,6 @@ describe('MdTable', () => {
       expect(table).toHaveAttribute('id', 'my-table');
       expect(table).toHaveAttribute('aria-describedby', 'desc');
       expect(table).toHaveClass('md-table', 'custom');
-    });
-
-    it('forwards attributes and merges className on MdTableCaption', () => {
-      renderInTable(
-        <MdTableCaption id="caption" className="custom">
-          Tittel
-        </MdTableCaption>,
-      );
-      const caption = screen.getByText('Tittel');
-      expect(caption).toHaveAttribute('id', 'caption');
-      expect(caption).toHaveClass('md-table__caption', 'custom');
     });
 
     it('forwards attributes and merges className on MdTableHead', () => {

@@ -4,11 +4,7 @@ import React from 'react';
 export interface MdTableProps extends React.TableHTMLAttributes<HTMLTableElement> {
   theme?: 'primary' | 'secondary';
   striped?: boolean;
-  /**
-   * Border around the outer edge of the table. Defaults to `true`.
-   * Does not affect inner borders: row bottom borders are set with `bordered` on `MdTableRow` (default `true`),
-   * and cell borders with `bordered` on `MdTableCell` / `MdTableHeaderCell` (default `false`).
-   */
+  /** Border around the outer edge of the table. Defaults to `true`. */
   bordered?: boolean;
 }
 

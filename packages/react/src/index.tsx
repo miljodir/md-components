@@ -174,7 +174,6 @@ import MdStep, { type MdStepProps } from './stepper/MdStep';
 import MdStepper, { type MdStepperProps } from './stepper/MdStepper';
 import MdTable, { type MdTableProps } from './table/MdTable';
 import MdTableBody, { type MdTableBodyProps } from './table/MdTableBody';
-import MdTableCaption, { type MdTableCaptionProps } from './table/MdTableCaption';
 import MdTableCell, { type MdTableCellProps } from './table/MdTableCell';
 import MdTableContainer, { type MdTableContainerProps } from './table/MdTableContainer';
 import MdTableHead, { type MdTableHeadProps } from './table/MdTableHead';
@@ -380,8 +379,6 @@ export {
   MdPaginationProps,
   MdTable,
   MdTableProps,
-  MdTableCaption,
-  MdTableCaptionProps,
   MdTableHead,
   MdTableHeadProps,
   MdTableBody,

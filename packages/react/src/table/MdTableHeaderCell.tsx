@@ -16,7 +16,6 @@ export interface MdTableHeaderCellSorting {
 }
 
 export interface MdTableHeaderCellProps extends React.ThHTMLAttributes<HTMLTableCellElement> {
-  bordered?: boolean;
   alignment?: 'left' | 'center' | 'right';
   /** Makes the header sortable. Intended for column headers. */
   sorting?: MdTableHeaderCellSorting;
@@ -31,7 +30,6 @@ const sortIcons = {
 export const MdTableHeaderCell: React.FC<MdTableHeaderCellProps> = ({
   className,
   children,
-  bordered = false,
   alignment = 'left',
   sorting,
   ...otherProps
@@ -39,7 +37,6 @@ export const MdTableHeaderCell: React.FC<MdTableHeaderCellProps> = ({
   const classNames = classnames(
     'md-table__header-cell',
     {
-      'md-table__header-cell--bordered': bordered,
       'md-table__header-cell--align-center': alignment === 'center',
       'md-table__header-cell--align-right': alignment === 'right',
     },
