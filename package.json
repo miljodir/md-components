@@ -39,7 +39,7 @@
     "@storybook/addon-docs": "^10.6.7",
     "@storybook/addon-links": "^10.6.7",
     "@storybook/addon-webpack5-compiler-babel": "^4.0.1",
-    "@storybook/react-webpack5": "^10.6.7",
+    "@storybook/react-webpack5": "^11.0.5",
     "@storybook/storybook-deployer": "^2.8.16",
     "@types/node": "^25.3.1",
     "@types/react": "^19.3.0",
