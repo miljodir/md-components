@@ -12,7 +12,7 @@ import Editorial from './docs/Badge.mdx';
 import React from 'react';
 
 export default {
-  title: 'Components/Badge',
+  title: 'Komponenter/Badge',
   component: MdBadge,
   parameters: {
     docs: {

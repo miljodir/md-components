@@ -5,7 +5,7 @@ import MdPrintIcon64 from '../../../packages/react/src/icons/MdPrintIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Print',
+  title: 'Utdatert/Ikoner/Print',
   component: MdPrintIcon,
   parameters: {
     docs: {

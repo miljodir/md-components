@@ -11,7 +11,7 @@ import type { ChangeEvent } from 'react';
 import Editorial from './docs/Input.mdx';
 
 export default {
-  title: 'Form/Input',
+  title: 'Skjema/Input',
   component: MdInput,
   parameters: {
     docs: {
@@ -58,7 +58,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },     
+    },
     value: {
       type: { name: 'string' },
       description: 'Inputs value',

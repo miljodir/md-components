@@ -6,7 +6,7 @@ import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/FileUpload.mdx';
 
 export default {
-  title: 'Form/FileUpload',
+  title: 'Skjema/FileUpload',
   component: MdFileUpload,
   parameters: {
     docs: {

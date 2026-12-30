@@ -8,7 +8,7 @@ import { MdCheckbox } from '../../packages/react/src/formElements/MdCheckbox';
 import type { MdCheckboxProps } from '../../packages/react/src/formElements/MdCheckbox';
 
 export default {
-  title: 'Form/Checkbox',
+  title: 'Skjema/Checkbox',
   component: MdCheckbox,
   parameters: {
     docs: {
@@ -115,7 +115,7 @@ const Template = (args: MdCheckboxProps) => {
 
 export const Checkbox = Template.bind({});
 Checkbox.args = {
-  label: 'Example checkbox',
+  label: 'Avkrysningsboks',
   checked: true,
   value: 'checkbox_value',
   disabled: false,

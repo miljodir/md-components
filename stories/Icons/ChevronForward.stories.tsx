@@ -5,14 +5,14 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Chevron Forward',
+  title: 'Ikoner/Chevron Forward',
   component: MdIconChevronForward,
   parameters: {
     docs: {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Chevron forward icon.  Color can be inherited from parent, or set directly on the component. In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconChevronForward } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconChevronForward } from '@miljodirektoratet/md-react'` <br/><br/> Chevron forward-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },

@@ -1,8 +1,15 @@
 
 
-A form component for select.
+Select-komponenten benyttes når brukeren skal velge ett eller flere alternativ fra en forhåndsdefinert nedtrekksliste.
+Komponenten finnes både som single select og multi select, avhengig av om brukeren skal kunne velge ett eller flere alternativ.
+Brukeren kan åpne nedtrekkslisten og velge alternativ direkte fra listen. I multi select kan brukeren velge flere alternativer samtidig, og de valgte alternativene vises i feltet.
+Hvis select-feltet ikke validerer, viser systemet en feilmelding som forklarer hva som er galt. Feilmeldingen erstatter en eventuell hjelpetekst, så den må i tilfelle gjenta informasjonen fra hjelpeteksten.
 
-Can handle single or mulitple selections. For single selection set `value` to a string (can be empty string for no pre-selected value), for multiselect, set `value` to an array of strings (can be empty array for no pre-selected value).
+- Bruk single select når brukeren kun skal kunne velge ett alternativ.
+- Bruk multi select når brukeren skal kunne velge flere alternativ samtidig.
+- Hvis brukeren kun har tre eller færre valgalternativer, bruk heller Radio buttons eller Checkbox, avhengig av om brukeren kan velge ett eller flere alternativ.
+
+For single select, sett `value` til en tekststreng (kan være en tom streng dersom ingenting skal være forhåndsvalgt); for multi select, sett `value` til et array med tekststrenger (kan være et tomt array dersom ingenting skal være forhåndsvalgt.)
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/Select/docs/Select.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

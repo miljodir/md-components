@@ -5,7 +5,7 @@ import Editorial from './docs/DescriptionListItem.mdx';
 import type { Meta, StoryFn } from '@storybook/react-webpack5';
 
 const meta = {
-  title: 'Components/DescriptionList/DescriptionListItem',
+  title: 'Komponenter/DescriptionList/DescriptionListItem',
   component: MdDescriptionListItem,
   parameters: {
     docs: {
@@ -64,6 +64,6 @@ export const DescriptionListItem: StoryFn<typeof MdDescriptionListItem> = args =
 };
 
 DescriptionListItem.args = {
-  label: 'Label 1',
-  children: 'Value 1',
+  label: 'Term 1',
+  children: 'Beskrivelse',
 };

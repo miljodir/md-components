@@ -12,7 +12,7 @@ import MdIconWarning from '../../packages/react/src/icons-material/MdIconWarning
 import Editorial from './docs/Tabs.mdx';
 
 export default {
-  title: 'Components/Tabs',
+  title: 'Komponenter/Tabs',
   component: MdTabs,
   parameters: {
     docs: {
@@ -130,32 +130,32 @@ export const MixedVariants: StoryFn<Args> = (args: Args) => {
       chipsPrefixIcon={args.chipsPrefixIcon ? <MdIconCheck /> : null}
       compact={args.compact}
     >
-      <MdTab title="Text only" disabled={args.disabledTabs?.includes('Tab 1')}>
-        {panelContent('Text only', 'This tab uses a plain text label without an icon or badge.')}
+      <MdTab title="Kun tekst" disabled={args.disabledTabs?.includes('Tab 1')}>
+        {panelContent('Kun tekst', 'Denne fanen bruker en ren tekstetikett, uten ikon eller badge.')}
       </MdTab>
       <MdTab
-        title="With icon"
+        title="Med ikon"
         disabled={args.disabledTabs?.includes('Tab 2')}
         leftIcon={<MdIconHome aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon and text', 'This tab combines a left icon with a text label.')}
+        {panelContent('Ikon og tekst', 'Denne fanen kombinerer et venstrestilt ikon med en tekstetikett.')}
       </MdTab>
       <MdTab
-        title="With badge"
+        title="Med badge"
         disabled={args.disabledTabs?.includes('Tab 3')}
         badge={<MdBadge count={3} size="small" theme="info" />}
       >
-        {panelContent('Badge', 'This tab combines a text label with a badge on the right.')}
+        {panelContent('Tekst og badge', 'Denne fanen kombinerer en tekstetikett med en badge på høyre side.')}
       </MdTab>
       <MdTab
-        title="Only icon"
+        title="Kun ikon"
         iconOnly
         disabled={args.disabledTabs?.includes('Tab 4')}
         leftIcon={<MdIconInfo aria-hidden="true" width="20" height="20" />}
       >
         {panelContent(
-          'Icon only',
-          'This tab is only icon. Use a meaningful title for screen readers when displaying icons only.',
+          'Kun ikon',
+          'Denne fanen bruker kun et ikon. Bruk en beskrivende tittel for skjermlesere når kun ikoner vises.',
         )}
       </MdTab>
     </MdTabs>
@@ -171,14 +171,14 @@ export const PlainText: StoryFn<Args> = (args: Args) => {
       chipsPrefixIcon={args.chipsPrefixIcon ? <MdIconCheck /> : null}
       compact={args.compact}
     >
-      <MdTab title="Tab 1" disabled={args.disabledTabs?.includes('Tab 1')}>
-        {panelContent('Plain text', 'This tab contains only a text label.')}
+      <MdTab title="Fane 1" disabled={args.disabledTabs?.includes('Tab 1')}>
+        {panelContent('Ren tekst', 'Denne fanen inneholder kun en tekstetikett.')}
       </MdTab>
-      <MdTab title="Tab 2" disabled={args.disabledTabs?.includes('Tab 2')}>
-        {panelContent('Plain text', 'This tab also contains only a text label.')}
+      <MdTab title="Fane 2" disabled={args.disabledTabs?.includes('Tab 2')}>
+        {panelContent('Ren tekst', 'Denne fanen inneholder også kun en tekstetikett.')}
       </MdTab>
-      <MdTab title="Tab 3" disabled={args.disabledTabs?.includes('Tab 3')}>
-        {panelContent('Plain text', 'Use this variant for simple text-based navigation.')}
+      <MdTab title="Fane 3" disabled={args.disabledTabs?.includes('Tab 3')}>
+        {panelContent('Ren tekst', 'Bruk denne varianten for enkel, tekstbasert navigasjon.')}
       </MdTab>
     </MdTabs>
   );
@@ -194,25 +194,25 @@ export const IconsAndText: StoryFn<Args> = (args: Args) => {
       compact={args.compact}
     >
       <MdTab
-        title="Tab 1"
+        title="Fane 1"
         disabled={args.disabledTabs?.includes('Tab 1')}
         leftIcon={<MdIconHome aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon and text', 'This tab combines a left icon with a text label.')}
+        {panelContent('Ikon og tekst', 'Denne fanen kombinerer et venstrestilt ikon med en tekstetikett.')}
       </MdTab>
       <MdTab
-        title="Tab 2"
+        title="Fane 2"
         disabled={args.disabledTabs?.includes('Tab 2')}
         leftIcon={<MdIconInfo aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon and text', 'Icons help users identify the tab at a glance.')}
+        {panelContent('Ikon og tekst', 'Ikoner hjelper brukere med å identifisere fanen raskere.')}
       </MdTab>
       <MdTab
-        title="Tab 3"
+        title="Fane 3"
         disabled={args.disabledTabs?.includes('Tab 3')}
         leftIcon={<MdIconWarning aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon and text', 'The text remains available alongside the icon.')}
+        {panelContent('Ikon og tekst', 'Teksten forblir tilgjengelig ved siden av ikonet.')}
       </MdTab>
     </MdTabs>
   );
@@ -228,28 +228,28 @@ export const IconsOnly: StoryFn<Args> = (args: Args) => {
       compact={args.compact}
     >
       <MdTab
-        title="Tab 1"
+        title="Fane 1"
         iconOnly
         disabled={args.disabledTabs?.includes('Tab 1')}
         leftIcon={<MdIconHome aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon only', 'The visible label is hidden, but the accessible name remains available.')}
+        {panelContent('Kun ikon', 'Tekstetiketten er skjult, men fanen har fortsatt et tilgjengelig navn.')}
       </MdTab>
       <MdTab
-        title="Tab 2"
+        title="Fane 2"
         iconOnly
         disabled={args.disabledTabs?.includes('Tab 2')}
         leftIcon={<MdIconInfo aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon only', 'Use a meaningful title for screen readers when displaying icons only.')}
+        {panelContent('Kun ikon', 'Bruk en beskrivende tittel for skjermlesere når kun ikoner vises.')}
       </MdTab>
       <MdTab
-        title="Tab 3"
+        title="Fane 3"
         iconOnly
         disabled={args.disabledTabs?.includes('Tab 3')}
         leftIcon={<MdIconWarning aria-hidden="true" width="20" height="20" />}
       >
-        {panelContent('Icon only', 'Icon-only tabs work best with familiar, distinct icons.')}
+        {panelContent('Kun ikon', 'Faner med kun ikoner fungerer best med velkjente, tydelige ikoner.')}
       </MdTab>
     </MdTabs>
   );
@@ -265,25 +265,25 @@ export const Badges: StoryFn<Args> = (args: Args) => {
       compact={args.compact}
     >
       <MdTab
-        title="Tab 1"
+        title="Fane 1"
         disabled={args.disabledTabs?.includes('Tab 1')}
         badge={<MdBadge count={3} size="small" theme="info" />}
       >
-        {panelContent('Badge', 'A badge can communicate a count or status to the right of the label.')}
+        {panelContent('Badge', 'En badge kan vise et antall eller en status til høyre for tekstetiketten.')}
       </MdTab>
       <MdTab
-        title="Tab 2"
+        title="Fane 2"
         disabled={args.disabledTabs?.includes('Tab 2')}
         badge={<MdBadge count={12} size="small" theme="success" />}
       >
-        {panelContent('Badge', 'Badges are used together with a text label.')}
+        {panelContent('Badge', 'Badges brukes sammen med en tekstetikett.')}
       </MdTab>
       <MdTab
-        title="Tab 3"
+        title="Fane 3"
         disabled={args.disabledTabs?.includes('Tab 3')}
         badge={<MdBadge count={0} size="small" theme="warning" />}
       >
-        {panelContent('Badge', 'A badge is placed on the right side of the tab text.')}
+        {panelContent('Badge', 'En badge plasseres til høyre for tekstetiketten.')}
       </MdTab>
     </MdTabs>
   );

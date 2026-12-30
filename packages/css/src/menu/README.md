@@ -1,8 +1,8 @@
 # Menu
 
-A dropdown menu component for accessing commands and actions. Built on [Ariakit Menu](https://ariakit.org/components/menu).
+En nedtrekksmeny-komponent for tilgang til kommandoer og handlinger. Bygget på [Ariakit Menu](https://ariakit.org/components/menu).
 
-## HTML Structure
+## HTML-struktur
 
 ```html
 <!-- Trigger (rendered as-is, Ariakit adds aria-haspopup / aria-expanded) -->
@@ -34,7 +34,7 @@ A dropdown menu component for accessing commands and actions. Built on [Ariakit 
 </div>
 ```
 
-## Modifiers
+## Modifikatorer
 
 | Class | Description |
 |-------|-------------|

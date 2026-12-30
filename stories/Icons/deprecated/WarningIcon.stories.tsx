@@ -5,7 +5,7 @@ import MdWarningIcon64 from '../../../packages/react/src/icons/MdWarningIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Warning',
+  title: 'Utdatert/Ikoner/Warning',
   component: MdWarningIcon,
   parameters: {
     docs: {

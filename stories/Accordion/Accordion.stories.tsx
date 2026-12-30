@@ -9,7 +9,7 @@ import Editorial from './docs/Accordion.mdx';
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/Accordion/Accordion',
+  title: 'Komponenter/Accordion/Accordion',
   component: MdAccordion,
   parameters: {
     docs: {

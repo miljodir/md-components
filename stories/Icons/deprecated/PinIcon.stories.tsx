@@ -6,7 +6,7 @@ import MdPinIcon64 from '../../../packages/react/src/icons/MdPinIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Pin',
+  title: 'Utdatert/Ikoner/Pin',
   component: MdPinIcon,
   parameters: {
     docs: {

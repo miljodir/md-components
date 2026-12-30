@@ -8,7 +8,7 @@ import MdZoomIconPlus64 from '../../../packages/react/src/icons/MdZoomIconPlus64
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Zoom',
+  title: 'Utdatert/Ikoner/Zoom',
   component: MdZoomIcon,
   parameters: {
     docs: {

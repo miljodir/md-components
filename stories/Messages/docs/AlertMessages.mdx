@@ -1,6 +1,35 @@
 
 
-A component for alerts. Closable/removable by default. In addition to the properties presented here, the component accepts all standard attributes of a HTML Div element.
+Alert brukes til å vise meldinger som krever brukerens oppmerksomhet. Den kan informere om status, endringer, advarsler eller feil i en løsning. 
+Alert skiller seg tydelig visuelt fra innholdet rundt, og skal hjelpe brukeren å forstå situasjonen raskt. Komponenten kan brukes med/uten overskrift, med/uten tekstinnhold og med/uten lukkemulighet.
+
+I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `div`-element.
+
+Passer til å:
+- bekrefte at en handling er utført (for eksempel innsending av skjema)
+- informere om feil som kun påvirker en mindre funksjon i løsningen
+- informere om midlertidige problemer, som tilkoblingsfeil eller API-feil som ofte løses ved å laste inn siden på nytt
+- gjøre brukeren oppmerksom på risiko eller konsekvenser de bør vurdere
+
+## Info message
+- Formål: Formidle en spesifikk informasjonsmelding relatert til en hendelse eller handling.
+- Bruk: Når du vil gjøre brukeren oppmerksom på noe viktig, men ikke kritisk – f.eks. statusmeldinger, oppdateringer eller påminnelser.
+
+## Success message
+- Formål: Bekrefte at en handling er utført med suksess.
+- Bruk: Når en prosess er fullført eller data er sendt inn korrekt. Skal skape trygghet hos brukeren og signalisere at alt er i orden.
+
+## Warning message
+- Formål: Varsle brukeren om noe som krever oppmerksomhet, men som ikke nødvendigvis stopper videre handling.
+- Bruk: Når brukeren må være obs på en mulig risiko, begrensning eller uønsket konsekvens. Brukes for å fange oppmerksomhet før bruker tar et valg.
+
+## Error message
+- Formål: Kommunisere at noe har gått galt og må rettes opp.
+- Bruk: Når en handling ikke kan fullføres, eller systemet krever korrigering før brukeren kan gå videre. Skal være tydelig og prioritert i grensesnittet.
+
+## Info box
+- Formål: Vise nøytral informasjon eller generell veiledning som ikke er knyttet til en spesifikk handling.
+- Bruk: Når du ønsker å gi brukeren mer kontekst eller støtte, uten at det haster eller er kritisk. Kan brukes som inline informasjon i skjema eller sideinnhold.
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/Messages/docs/AlertMessages.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

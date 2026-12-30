@@ -6,14 +6,14 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Table',
+  title: 'Ikoner/Table',
   component: MdIconTable,
   parameters: {
     docs: {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Table icon. Color can be inherited from parent, or set directly on the component. In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconTable } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconTable } from '@miljodirektoratet/md-react'` <br/><br/> Table-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },

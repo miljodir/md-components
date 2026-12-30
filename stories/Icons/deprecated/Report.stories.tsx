@@ -6,7 +6,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 
 
 export default {
-  title: 'Deprecated/Icons/Report',
+  title: 'Utdatert/Ikoner/Report',
   component: MdIconReport,
   parameters: {
     docs: {

@@ -1,7 +1,7 @@
 import { Meta } from '@storybook/addon-docs/blocks';
 
 <Meta
-  title="Introduction/Getting started"
+  title="Introduksjon/Kom i gang"
   parameters={{
     viewMode: 'docs',
     previewTabs: {
@@ -13,27 +13,24 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 <div className="gs-wrapper">
 
-# Getting started
+# Kom i gang
 
-## Installation
-
-Install the necessary packages from npm
+## Installasjon
+Installer de nødvendige pakkene fra npm.
 
 ```bash
 npm install @miljodirektoratet/md-react @miljodirektoratet/md-css
 ```
 
-You can install the CSS-package only, if you do not need the React components.
+Du kan installere kun CSS-pakken dersom du ikke trenger React-komponentene.
 
-## Usage
-
-Each Story in this Storybook has instructions on how the component should be implemented and used, but here are some examples.
+## Bruk
+Hver story i denne Storybooken har instrukser for hvordan komponenten bør implementeres og brukes, men her følger noen eksempler.
 
 ### React
+For å bruke komponentene i ditt React-prosjekt, importer de komponentene du ønsker å bruke. 
 
-To use the components in your React project, import the components you want to use into your project.
-
-Example for using the MdButton component:
+Eksempel på bruk av MdButton-komponenten:
 
 ```jsx
 // my-component.jsx|tsx
@@ -49,12 +46,10 @@ import { MdButton } from @miljodirektoratet/md-react;
 ```
 
 ### CSS
+Importer CSS-en inn i prosjektet ditt. Dette kan gjøres på flere måter. Alle klassenavn har prefikset `md-`, så sørg for at disse ikke kommer i konflikt med dine egne klassenavn.
 
-Import css into you project. This can be done in several ways. All classes are prefixed with `md-`, so ensure these classes do not conflict with your own class names.
-
-#### Globally
-
-Import the CSS into your main.js-file if you use Vite, or other build tools. This will enable all styles for your entire project.
+#### Globalt 
+Importer CSS-en i din `main.js`-fil hvis du bruker Vite eller andre verktøy for bygging. Dette vil aktivere alle stiler for hele prosjektet ditt.
 
 ```javascript
 // main.js|ts
@@ -62,9 +57,8 @@ Import the CSS into your main.js-file if you use Vite, or other build tools. Thi
 import '@miljodirektoratet/md-css';
 ```
 
-#### Per component
-
-Import the CSS directly into you React component, where you want to use a component from the lib. There is no tree-shaking in the CSS packages, so the full CSS will be imported.
+#### Per komponent
+Importer CSS-en direkte i React-komponenten der du ønsker å bruke en komponent fra biblioteket. CSS-pakkene støtter ikke "tree-shaking", så CSS-en vil bli importert i sin helhet.
 
 ```jsx
 // my-component.jsx|tsx

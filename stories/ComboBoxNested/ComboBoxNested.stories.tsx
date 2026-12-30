@@ -10,7 +10,7 @@ import Editorial from './docs/ComboBoxNested.mdx';
 
 export default {
   tags: ['!dev', '!autodocs'],
-  title: 'Form/ComboBoxNested',
+  title: 'Skjema/ComboBoxNested',
   component: MdComboBoxNested,
   parameters: {
     docs: {

@@ -6,14 +6,14 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Check circle',
+  title: 'Ikoner/Check circle',
   component: MdIconCheckCircle,
   parameters: {
     docs: {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Check circle icon. Color can be inherited from parent, or set directly on the component. In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconCheckCircle } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconCheckCircle } from '@miljodirektoratet/md-react'` <br/><br/> Check circle-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },

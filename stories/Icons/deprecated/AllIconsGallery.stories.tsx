@@ -44,7 +44,7 @@ import MdZoomIcon from '../../../packages/react/src/icons/MdZoomIcon';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Gallery',
+  title: 'Utdatert/Ikoner/Gallery',
   parameters: {
     docs: {
       page: () => {

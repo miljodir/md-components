@@ -16,7 +16,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Menu.mdx';
 
 export default {
-  title: 'Components/Menu',
+  title: 'Komponenter/Menu',
   component: MdMenu,
   parameters: {
     docs: {
@@ -87,17 +87,17 @@ const defaultGroups: MdMenuGroupOption[] = [
   {
     id: 'g1',
     items: [
-      { id: 'edit', label: 'Edit', onClick: action('Edit') },
-      { id: 'copy', label: 'Copy', onClick: action('Copy') },
-      { id: 'share', label: 'Share', onClick: action('Share') },
-      { id: 'delete', label: 'Delete', disabled: true },
+      { id: 'edit', label: 'Rediger', onClick: action('Edit') },
+      { id: 'copy', label: 'Kopier', onClick: action('Copy') },
+      { id: 'share', label: 'Del', onClick: action('Share') },
+      { id: 'delete', label: 'Slett', disabled: true },
     ],
   },
 ];
 
 const Template: StoryFn<MdMenuProps> = (args) => {
   return (
-    <div style={{ padding: '2rem' }}>
+    <div style={{ minHeight: '300px' }}>
       <MdMenu {...args} />
     </div>
   );
@@ -105,7 +105,7 @@ const Template: StoryFn<MdMenuProps> = (args) => {
 
 export const Default = Template.bind({});
 Default.args = {
-  trigger: <MdButton>{'Actions'}</MdButton>,
+  trigger: <MdButton>{'Menyknapp'}</MdButton>,
   groups: defaultGroups,
   size: 'default',
   showDividers: false,
@@ -114,15 +114,15 @@ Default.args = {
 
 export const WithIcons = Template.bind({});
 WithIcons.args = {
-  trigger: <MdButton>Actions</MdButton>,
+  trigger: <MdButton>Menyknapp</MdButton>,
   groups: [
     {
       id: 'g1',
       items: [
-        { id: 'edit', label: 'Edit', icon: <MdIconEdit />, onClick: action('Edit') },
-        { id: 'copy', label: 'Copy', icon: <MdIconContentCopy />, onClick: action('Copy') },
-        { id: 'download', label: 'Download', icon: <MdIconDownload />, onClick: action('Download') },
-        { id: 'delete', label: 'Delete', icon: <MdIconDelete />, disabled: true },
+        { id: 'edit', label: 'Rediger', icon: <MdIconEdit />, onClick: action('Edit') },
+        { id: 'copy', label: 'Kopier', icon: <MdIconContentCopy />, onClick: action('Copy') },
+        { id: 'download', label: 'Last ned', icon: <MdIconDownload />, onClick: action('Download') },
+        { id: 'delete', label: 'Slett', icon: <MdIconDelete />, disabled: true },
       ],
     },
   ] as MdMenuGroupOption[],
@@ -130,29 +130,29 @@ WithIcons.args = {
 
 export const WithGroupHeadingsAndDividers = Template.bind({});
 WithGroupHeadingsAndDividers.args = {
-  trigger: <MdButton>Options</MdButton>,
+  trigger: <MdButton>Alternativer</MdButton>,
   showDividers: true,
   groups: [
     {
       id: 'file',
-      heading: 'File',
+      heading: 'Fil',
       items: [
-        { id: 'download', label: 'Download', icon: <MdIconDownload />, onClick: action('Download') },
-        { id: 'upload', label: 'Upload', icon: <MdIconUpload />, onClick: action('Upload') },
+        { id: 'download', label: 'Last ned', icon: <MdIconDownload />, onClick: action('Download') },
+        { id: 'upload', label: 'Last opp', icon: <MdIconUpload />, onClick: action('Upload') },
       ],
     },
     {
       id: 'edit',
-      heading: 'Edit',
+      heading: 'Rediger',
       items: [
-        { id: 'edit-item', label: 'Edit', icon: <MdIconEdit />, onClick: action('Edit') },
-        { id: 'copy', label: 'Copy', icon: <MdIconContentCopy />, onClick: action('Copy') },
+        { id: 'edit-item', label: 'Rediger', icon: <MdIconEdit />, onClick: action('Edit') },
+        { id: 'copy', label: 'Kopier', icon: <MdIconContentCopy />, onClick: action('Copy') },
       ],
     },
     {
       id: 'danger',
-      heading: 'Danger zone',
-      items: [{ id: 'delete', label: 'Delete', icon: <MdIconDelete />, onClick: action('Delete') }],
+      heading: 'Risikosone',
+      items: [{ id: 'delete', label: 'Slett', icon: <MdIconDelete />, onClick: action('Delete') }],
     },
   ] as MdMenuGroupOption[],
   size: 'default',
@@ -160,14 +160,18 @@ WithGroupHeadingsAndDividers.args = {
 
 export const IconButtonTrigger = Template.bind({});
 IconButtonTrigger.args = {
-  trigger: <MdIconButton label="Profile"><MdIconPerson /></MdIconButton>,
+  trigger: (
+    <MdIconButton label="Profile">
+      <MdIconPerson />
+    </MdIconButton>
+  ),
   groups: [
     {
       id: 'g1',
       items: [
-        { id: 'edit', label: 'Edit', icon: <MdIconEdit />, onClick: action('Edit') },
-        { id: 'copy', label: 'Copy', icon: <MdIconContentCopy />, onClick: action('Copy') },
-        { id: 'delete', label: 'Delete', icon: <MdIconDelete />, onClick: action('Delete') },
+        { id: 'edit', label: 'Rediger', icon: <MdIconEdit />, onClick: action('Edit') },
+        { id: 'copy', label: 'Kopier', icon: <MdIconContentCopy />, onClick: action('Copy') },
+        { id: 'delete', label: 'Slett', icon: <MdIconDelete />, onClick: action('Delete') },
       ],
     },
   ] as MdMenuGroupOption[],

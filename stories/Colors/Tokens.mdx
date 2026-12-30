@@ -5,7 +5,7 @@ import { MdAlertMessage } from '../../packages/react/src/messages/MdAlertMessage
 import { Token } from './Token.tsx';
 
 <Meta
-  title="Introduction/Colors, typography & tokens/Tokens"
+  title="Introduksjon/Farger, typografi og tokens/Tokens"
   parameters={{
     viewMode: 'docs',
     previewTabs: {
@@ -17,42 +17,41 @@ import { Token } from './Token.tsx';
 
 # Tokens
 
-We use semantic design tokens in css for most of our css variables. These tokens help maintain a consistent design language across our components and make it easier to update styles in the future.<br/>
-We try to give these tokens <strong>meaningful names</strong> that reflect their purpose and usage within the design system. <br/><br/>
-These tokens use variables defined in the [Colors section](/docs/introduction-colors-tokens-colors--docs)
+Vi bruker semantiske "design tokens" i CSS for de fleste av CSS-variablene våre. 
+Disse bidrar til å opprettholde et konsekvent designspråk på tvers av komponentene våre, og gjør det enklere å oppdatere stiler i fremtiden. <br/>
+Vi forsøker å gi disse tokensene <strong>meningsfulle navn</strong> som gjenspeiler formålet og bruken av dem i designsystemet.
 
-## Colors
+Disse tokensene benytter variabler som er definert i [Farger-seksjonen](/docs/introduksjon-farger-typografi-og-tokens-farger--docs)
 
-### CTA
+## Farger
 
-##### Primary
+### CTA (Call to action)
 
+##### Primær
 <Token token="--md-color-cta-primary-default" variable="var(--md-color-green-10)" />
 <Token token="--md-color-cta-primary-hover" variable="var(--md-color-green-11)" />
 <Token token="--md-color-cta-primary-focus" variable="var(--md-color-green-8)" />
 <Token token="--md-color-cta-primary-active" variable="var(--md-color-green-13)" />
-##### Secondary
+
+##### Sekundær
 <Token token="--md-color-cta-secondary-default" variable="var(--md-color-grey-white)" />
 <Token token="--md-color-cta-secondary-stroke" variable="var(--md-color-green-10)" />
 <Token token="--md-color-cta-secondary-hover" variable="var(--md-color-green-2)" />
 <Token token="--md-color-cta-secondary-active" variable="var(--md-color-green-3)" />
 
-### Disabled
-
+### Deaktivert (Disabled)
 <Token token="--md-color-disabled-default" variable="var(--md-color-grey-5)" />
 <Token token="--md-color-disabled-dark" variable="var(--md-color-grey-6)" />
 <Token token="--md-color-disabled-bg" variable="var(--md-color-grey-3)" />
 
-### Background
-
+### Bakgrunn
 <Token token="--md-color-background-primary" variable="var(--md-color-grey-white)" />
 <Token token="--md-color-background-beige" variable="var(--md-color-beige-1)" />
 <Token token="--md-color-background-grey" variable="var(--md-color-grey-1)" />
 
-### Attention
+### Oppmerksomhet (Attention)
 
-##### Error
-
+##### Feil (Error)
 <Token token="--md-color-attention-error-primary" variable="var(--md-color-attention-error-6)" />
 <Token token="--md-color-attention-error-primary-hover" variable="var(--md-color-attention-error-7)" />
 <Token token="--md-color-attention-error-primary-active" variable="var(--md-color-attention-error-8)" />
@@ -66,8 +65,7 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-attention-error-surface-active" variable="var(--md-color-error-surface-active)" />
 <Token token="--md-color-attention-error-border" variable="var(--md-color-attention-error-6)" />
 
-##### Warning
-
+##### Advarsel (Warning)
 <Token token="--md-color-attention-warning-primary" variable="var(--md-color-attention-warning-6)" />
 <Token token="--md-color-attention-warning-primary-hover" variable="var(--md-color-attention-warning-7)" />
 <Token token="--md-color-attention-warning-primary-active" variable="var(--md-color-attention-warning-8)" />
@@ -77,8 +75,7 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-attention-warning-surface-active" variable="var(--md-color-attention-warning-4)" />
 <Token token="--md-color-attention-warning-border" variable="var(--md-color-attention-warning-5)" />
 
-##### Success
-
+##### Bekreftelse (Success)
 <Token token="--md-color-attention-success-primary" variable="var(--md-color-attention-success-6)" />
 <Token token="--md-color-attention-success-primary-hover" variable="var(--md-color-attention-success-7)" />
 <Token token="--md-color-attention-success-primary-active" variable="var(--md-color-attention-success-8)" />
@@ -89,7 +86,6 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-attention-success-border" variable="var(--md-color-attention-success-6)" />
 
 ##### Info
-
 <Token token="--md-color-attention-info-primary" variable="var(--md-color-attention-info-6)" />
 <Token token="--md-color-attention-info-primary-hover" variable="var(--md-color-attention-info-7)" />
 <Token token="--md-color-attention-info-primary-active" variable="var(--md-color-attention-info-8)" />
@@ -99,15 +95,16 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-attention-info-surface-active" variable="var(--md-color-attention-info-4)" />
 <Token token="--md-color-attention-info-border" variable="var(--md-color-attention-info-6)" />
 
-### Surface
-
+### Overflate (Surface)
 <Token token="--md-color-surface-white" variable="var(--md-color-grey-white)" />
-##### Primary
+
+##### Primær
 <Token token="--md-color-surface-primary" variable="var(--md-color-green-1)" />
 <Token token="--md-color-surface-primary-tinted" variable="var(--md-color-green-2)" />
 <Token token="--md-color-surface-primary-hover" variable="var(--md-color-green-3)" />
 <Token token="--md-color-surface-primary-active" variable="var(--md-color-green-4)" />
-##### Secondary
+
+##### Sekundær
 <Token token="--md-color-surface-secondary-light" variable="var(--md-color-beige-1)" />
 <Token token="--md-color-surface-secondary" variable="var(--md-color-beige-2)" />
 <Token token="--md-color-surface-secondary-tinted" variable="var(--md-color-beige-3)" />
@@ -116,14 +113,13 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-surface-secondary-dark" variable="var(--md-color-beige-6)" />
 <Token token="--md-color-surface-secondary-border" variable="var(--md-color-tertiary-brown-dark)" />
 
-##### Tertiary
+##### Tertiær
 <Token token="--md-color-surface-tertiary" variable="var(--md-color-secondary-20)" />
 <Token token="--md-color-surface-info-primary" variable="var(--md-color-primary-20)" />
 <Token token="--md-color-surface-info-secondary" variable="var(--md-color-secondary-40)" />
 <Token token="--md-color-surface-grey" variable="var(--md-color-grey-2)" />
 
-### Text
-
+### Tekst
 <Token token="--md-color-text-primary" variable="var(--md-color-grey-7)" />
 <Token token="--md-color-text-secondary" variable="var(--md-color-green-10)" />
 <Token token="--md-color-text-inverted" variable="var(--md-color-grey-white)" />
@@ -131,16 +127,15 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-text-visited" variable="var(--md-color-green-13)" />
 
 ### Border
-
 <Token token="--md-color-border-primary" variable="var(--md-color-grey-5)" />
 <Token token="--md-color-border-secondary" variable="var(--md-color-grey-3)" />
 <Token token="--md-color-border-tertiary" variable="var(--md-color-green-10)" />
 
-### Focus
+### Fokus
 <Token token="--md-color-focus-outer" variable="var(--md-color-green-12)" />
 <Token token="--md-color-focus-inner" variable="var(--md-color-grey-white)" />
 
-## Tertiary
+### Tertiær
 <Token token="--md-color-tertiary-blue-dark" variable="var(--md-color-tertiary-blue-dark)" />
 <Token token="--md-color-tertiary-blue-light" variable="var(--md-color-tertiary-blue-light)" />
 <Token token="--md-color-tertiary-pink-dark" variable="var(--md-color-tertiary-pink-dark)" />
@@ -150,8 +145,7 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-color-tertiary-brown-dark" variable="var(--md-color-tertiary-brown-dark)" />
 <Token token="--md-color-tertiary-brown-light" variable="var(--md-color-tertiary-brown-light)" />
 
-## Sizes
-
+## Størrelser
 <Token token="--md-size-0" variable="var(--md-spacing-0)" hidePreview />
 <Token token="--md-size-1" variable="var(--md-spacing-1)" hidePreview />
 <Token token="--md-size-2" variable="var(--md-spacing-2)" hidePreview />
@@ -173,7 +167,6 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-size-full" variable="var(--md-spacing-full)" hidePreview />
 
 ### Radius
-
 <Token token="--md-radius-xs" variable="var(--md-spacing-2)" hidePreview />
 <Token token="--md-radius-sm" variable="var(--md-spacing-4)" hidePreview />
 <Token token="--md-radius-md" variable="var(--md-spacing-8)" hidePreview />
@@ -183,21 +176,18 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-radius-half" variable="var(--md-spacing-half)" hidePreview />
 <Token token="--md-radius-full" variable="var(--md-spacing-full)" hidePreview />
 
-## Typography
+## Typografi
 
-### Typography Family
-
+### Familie
 <Token token="--md-typography-family-heading" variable="'SofiaPro-Regular', sans-serif" hidePreview />
 <Token token="--md-typography-family-body" variable="'Open Sans', sans-serif" hidePreview />
 <Token token="--md-typography-family-label" variable="'Open Sans', sans-serif" hidePreview />
 
-### Typography Weight
-
+### Vekt
 <Token token="--md-typography-weight-regular" variable="400" hidePreview />
 <Token token="--md-typography-weight-medium" variable="600" hidePreview />
 
-### Typography Size
-
+### Størrelse
 <Token token="--md-typography-size-12" variable="0.75rem" hidePreview />
 <Token token="--md-typography-size-14" variable="0.875rem" hidePreview />
 <Token token="--md-typography-size-16" variable="1rem" hidePreview />
@@ -207,7 +197,6 @@ These tokens use variables defined in the [Colors section](/docs/introduction-co
 <Token token="--md-typography-size-28" variable="1.75rem" hidePreview />
 <Token token="--md-typography-size-34" variable="2.125rem" hidePreview />
 
-### Typography Line Height
-
+### Linjeavstand
 <Token token="--md-typography-line-height-small" variable="1.3" hidePreview />
 <Token token="--md-typography-line-height-medium" variable="1.5" hidePreview />

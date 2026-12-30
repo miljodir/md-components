@@ -5,7 +5,7 @@ import MdMinusIcon64 from '../../../packages/react/src/icons/MdMinusIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Minus',
+  title: 'Utdatert/Ikoner/Minus',
   component: MdMinusIcon,
   parameters: {
     docs: {

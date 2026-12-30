@@ -1,8 +1,31 @@
 
 
-A wrapper component for accordion item components.
+Accordion er en komponent som lar brukeren vise eller skjule innhold ved behov.
 
-This can be used to group accordion items together so only one is expanded at a time, and set props that are shared between items.
+## Bruk Accordion når:
+- du vil vise informasjon som bare er relevant for noen brukere
+- du skal gi eksempler, utdypende informasjon eller svare på ofte stilte spørsmål
+- det skal være opp til brukeren om de vil lese innholdet
+- du har flere temaer eller spørsmål som kan grupperes i en liste
+
+## Unngå Accordion når:
+- du skal vise viktig informasjon som alle må få med seg
+- du skal plassere handlingsknapper eller viktige lenker i innholdet
+- innholdet er så viktig at det bør være synlig uten ekstra klikk
+
+## Retningslinjer
+Store tekstmengder kan være krevende for mange brukere. Accordion gjør det mulig å skjule informasjon som ikke er relevant for alle, slik at siden blir enklere å skanne og forstå.
+
+Samtidig bør du ikke bruke Accordion bare for å gjøre siden kortere eller mer ryddig. Når innhold skjules, er det en risiko for at brukeren ikke oppdager det. Vurder derfor nøye hva som bør være synlig med en gang, og hva som kan ligge i en Accordion.
+
+## Slots
+Komponenten benytter seg av slots. Det betyr at du kan legge hvilket som helst innhold inn i komponenten. Innhold som passer i accordion kan være tekstboks og ulike skjemakomponenter. 
+
+## Suffix
+Komponenten har eget felt for suffix. Suffixen benytter tag-komponenten, og kan skrus av og på
+
+## Lukk
+Komponenten har “lukk”-knapp nederst. Denne er nyttig å bruke hvis det er mye innhold i komponenten. Knappen kan skrus av dersom det ikke er behov for den. 
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/Accordion/docs/Accordion.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

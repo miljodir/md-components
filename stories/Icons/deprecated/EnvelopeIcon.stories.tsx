@@ -5,7 +5,7 @@ import MdEnvelopeIcon64 from '../../../packages/react/src/icons/MdEnvelopeIcon64
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Envelope',
+  title: 'Utdatert/Ikoner/Envelope',
   component: MdEnvelopeIcon,
   parameters: {
     docs: {

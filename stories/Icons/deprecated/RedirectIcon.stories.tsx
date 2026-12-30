@@ -5,7 +5,7 @@ import MdRedirectIcon64 from '../../../packages/react/src/icons/MdRedirectIcon64
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Redirect',
+  title: 'Utdatert/Ikoner/Redirect',
   component: MdRedirectIcon,
   parameters: {
     docs: {

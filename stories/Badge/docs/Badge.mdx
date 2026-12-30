@@ -1,30 +1,28 @@
 
 
-A Badge is a small, non-interactive component used to display status, notifications, or quantities. It can be used alone or together with other components to draw attention to information that is relevant to the user.
+Badge er en liten, ikke-interaktiv komponent som brukes for å vise status, varsler eller mengder. Den kan brukes alene eller sammen med andre komponenter for å trekke oppmerksomhet mot informasjon som er relevant for brukeren.
 
-The component can be used with or without numbers. **If no count is provided, it automatically displays as a dot**. You can still choose the color and select from the three different sizes.
+Komponenten kan brukes med eller uten tall. 
 
-## Use Badge to:
-- show quantities, such as unread messages, notifications, or tasks
-- show a simple status indicator, such as whether something is active, available, or requires attention
-- highlight information that does not require an action from the user
+## Bruk Badge for å:
+- vise antall, for eksempel uleste meldinger, varsler eller oppgaver
+- vise en enkel statusindikator, for eksempel om noe er aktivt, tilgjengelig eller krever oppmerksomhet
+- fremheve informasjon som ikke krever en handling fra brukeren
 
-**Avoid Badge when:**
-- you need to display text or categorization – use Tag instead
-- the user needs to be able to perform an action – use Button, Chip, or another interactive component instead
-- the information is important enough that it should not be communicated solely through color or shape
+## Unngå Badge når:
+- du skal vise tekst eller kategorisering – bruk heller Tag
+- brukeren skal kunne gjøre en handling – bruk heller Button, Chip eller en annen interaktiv komponent
+- informasjonen er viktig nok til at den ikke bør kommuniseres kun gjennom farge eller form
 
-## Variants
+## Varianter
+Badge kan brukes i ulike farger og varianter for å kommunisere forskjellige typer informasjon. Bruk farger som støtter betydningen av innholdet, og unngå å bruke farge alene som eneste måte å formidle status på.
 
-Badges can be used in various colors and variants to communicate different types of information. Use colors that support the meaning of the content, and avoid using color alone as the only way to convey status.
+## Plassering
+Badge kan plasseres:
+- inline sammen med tekst eller andre komponenter
+- flytende over et element, for eksempel over et ikon eller en avatar
 
-## Placement
-
-Badges can be placed:
-- inline along with text or other components
-- floating over an element, for example, over an icon or an avatar
-
-When a Badge is used without numbers, it should always have accompanying text or another explanation so that the information is accessible to all users. To position the Badge relative to other elements, you must provide your own styling for positioning. You can add the `className` attribute to the component and apply custom classes for positioning.
+Når Badge brukes uten tall, bør den alltid ha en tilhørende tekst eller annen forklaring slik at informasjonen er tilgjengelig for alle brukere.
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/Badge/docs/Badge.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

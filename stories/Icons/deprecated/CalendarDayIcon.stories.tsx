@@ -5,7 +5,7 @@ import MdCalendarDayIcon64 from '../../../packages/react/src/icons/MdCalendarDay
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/CalendarDay',
+  title: 'Utdatert/Ikoner/CalendarDay',
   component: MdCalendarDayIcon,
   parameters: {
     docs: {

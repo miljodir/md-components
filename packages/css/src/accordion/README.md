@@ -1,8 +1,8 @@
-# Structure
+# Struktur
 
-The `MdAccordion` component is a wrapper for `MdAccordionItem` components. This will create an accordion that allows one accordion item to be open a time. The props set on the `MdAccordion` is inherited by the `MdAccordionItem` children.
+`MdAccordion`-komponenten er en wrapper for `MdAccordionItem`-komponenter. Dette lager en accordion som tillater at bare ett accordion-element er åpent om gangen. Props som settes på `MdAccordion` arves av `MdAccordionItem`-elementene.
 
-To override props on children, just set the prop you want to override on the child. The following example sets the theme for all items, but is overridden on the last child:
+For å overstyre props på children-elementer, setter du propen du vil overstyre direkte på child-elementet. Følgende eksempel setter theme for alle elementer, men blir overstyrt på siste child-element:
 
 ```html
 <MdAccordion theme="secondary">
@@ -11,10 +11,10 @@ To override props on children, just set the prop you want to override on the chi
 </MdAccordion>
 ```
 
-When using the MdAccordion wrapper, the following properties can be overridden on each MdAccordionItem child:
-`theme`, `disabled`, `hideCloseButton` and `rounded`
+Når du bruker `MdAccordion`-wrapperen, kan følgende egenskaper overstyres for hvert `MdAccordionItem`-element:
+`theme`, `disabled`, `hideCloseButton` og `rounded`.
 
-See [Storybook](https://miljodir.github.io/md-components) for examples and more info.
+Se [Storybook](https://miljodir.github.io/md-components) for eksempler og mer informasjon.
 
 ```html
 <div class="md-accordion">

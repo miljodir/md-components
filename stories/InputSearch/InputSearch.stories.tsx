@@ -9,7 +9,7 @@ import type { ChangeEvent } from 'react';
 import Editorial from './docs/InputSearch.mdx';
 
 export default {
-  title: 'Form/InputSearch',
+  title: 'Skjema/InputSearch',
   component: MdInputSearch,
   parameters: {
     docs: {

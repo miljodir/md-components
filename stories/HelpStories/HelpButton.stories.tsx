@@ -8,7 +8,7 @@ import { MdHelpButton } from '../../packages/react/src/help/MdHelpButton';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/Help',
+  title: 'Komponenter/Help',
   component: MdHelpButton,
   parameters: {
     docs: {

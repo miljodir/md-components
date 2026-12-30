@@ -8,7 +8,7 @@ import type { MdMultiSelectOption } from '../../packages/react/src/formElements/
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Form/Multiselect',
+  title: 'Utdatert/Skjema/Multiselect',
   component: MdMultiSelect,
   parameters: {
     docs: {
@@ -25,7 +25,7 @@ export default {
         );
       },
       description: {
-        component: 'DEPRECATED! Use MdSelect with multiple selection enabled. See Form/Select/Multiselect for more.',
+        component: 'DEPRECATED! Use MdSelect with multiple selection enabled. See Skjema/Select/Multiselect for more.',
       },
     },
   },
@@ -52,7 +52,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },      
+    },
     options: {
       type: { name: 'array' },
       description: 'Array with data objects for select options',

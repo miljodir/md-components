@@ -8,7 +8,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Tag.mdx';
 
 export default {
-  title: 'Components/Tag',
+  title: 'Komponenter/Tag',
   component: MdTag,
   parameters: {
     docs: {
@@ -112,7 +112,7 @@ Tag.args = {
   type: 'base',
   label: 'Tag',
   showIcon: false,
-  customIcon: null,
+  customIcon: <MdIconInfo className="md-tag__icon" width="24" height="24" />,
   tooltipOnly: false,
 };
 

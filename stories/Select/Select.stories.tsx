@@ -4,12 +4,11 @@ import React from 'react';
 import { useArgs } from 'storybook/preview-api';
 import Readme from '../../packages/css/src/formElements/select/README.md';
 import { MdSelect } from '../../packages/react/src/formElements/MdSelect';
-
 import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/Select.mdx';
 
 export default {
-  title: 'Form/Select',
+  title: 'Skjema/Select',
   component: MdSelect,
   parameters: {
     docs: {
@@ -189,10 +188,10 @@ export const MultiSelect = Template.bind({});
 Select.args = {
   label: 'Label',
   options: [
-    { value: 'optionA', text: 'A option' },
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionC', text: 'C option' },
-    { value: 'optionD', text: 'D option' },
+    { value: 'optionA', text: 'Valg A' },
+    { value: 'optionB', text: 'Valg B' },
+    { value: 'optionC', text: 'Valg C' },
+    { value: 'optionD', text: 'Valg D' },
   ],
   value: 'optionB',
   disabled: false,
@@ -211,17 +210,18 @@ MultiSelect.args = {
     openClose: 'Åpne/lukke liste',
   },
   options: [
-    { value: 'optionA', text: 'A option' },
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionC', text: 'C option' },
-    { value: 'optionD', text: 'D option' },
+    { value: 'optionA', text: 'Valg A' },
+    { value: 'optionB', text: 'Valg B' },
+    { value: 'optionC', text: 'Valg C' },
+    { value: 'optionD', text: 'Valg D' },
   ],
   value: ['optionB'],
   disabled: false,
   mode: 'medium',
-  helpText: 'This is some very helpful text',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
   error: false,
-  errorText: '',
+  errorText: 'Feilmelding med forklaring og løsning.',
   dropdownHeight: null,
   allowReset: true,
 };

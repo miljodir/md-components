@@ -9,7 +9,7 @@ import type { ChangeEvent } from 'react';
 import Editorial from './docs/TextArea.mdx';
 
 export default {
-  title: 'Form/TextArea',
+  title: 'Skjema/TextArea',
   component: MdTextArea,
   parameters: {
     docs: {
@@ -56,7 +56,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },     
+    },
     value: {
       type: { name: 'string' },
       description: 'Inputs value',

@@ -8,7 +8,7 @@ import type { Meta, StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/DescriptionList.mdx';
 
 const meta = {
-  title: 'Components/DescriptionList/DescriptionList',
+  title: 'Komponenter/DescriptionList/DescriptionList',
   component: MdDescriptionList,
   parameters: {
     docs: {
@@ -72,11 +72,11 @@ export default meta;
 export const DescriptionList: StoryFn<typeof MdDescriptionList> = args => {
   return (
     <MdDescriptionList narrow={args.narrow}>
-      <MdDescriptionListItem label="Label 1">Value 1</MdDescriptionListItem>
+      <MdDescriptionListItem label="Term 1">Beskrivelse</MdDescriptionListItem>
       <MdDescriptionListItem
         label={
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            Label with html <MdIconSignpost width={20} />
+            Term med html <MdIconSignpost width={20} />
           </div>
         }
       >

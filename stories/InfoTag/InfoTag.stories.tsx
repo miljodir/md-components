@@ -7,7 +7,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/InfoTag.mdx';
 
 export default {
-  title: 'Deprecated/Components/InfoTag',
+  title: 'Utdatert/Komponenter/InfoTag',
   component: MdInfoTag,
   parameters: {
     docs: {

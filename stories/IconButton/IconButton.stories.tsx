@@ -16,7 +16,7 @@ import type { MdIconButtonProps } from '../../packages/react/src/iconButton/MdIc
 import Editorial from './docs/IconButton.mdx';
 
 export default {
-  title: 'Components/IconButton',
+  title: 'Komponenter/IconButton',
   component: MdIconButton,
   parameters: {
     docs: {

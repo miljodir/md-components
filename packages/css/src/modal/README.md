@@ -1,10 +1,10 @@
-# Structure
+# Struktur
 
-To use the `Modal` css in `@miljodirektoratet/md-css` as a standalone, without the accompanying React component, please use the following HTML structure.
+For å bruke CSS-en for `Modal` fra `@miljodirektoratet/md-css` som en selvstendig variant – uten den tilhørende React-komponenten – bruk følgende HTML-struktur.
 
-Class names in brackets [] are optional-/togglable-/decorator- or state dependant classes.
+Klassenavn i hakeparenteser [] er valgfrie, togglable-/decorator- eller state-avhengige klasser.
 
-See [Storybook](https://miljodir.github.io/md-components) for examples and more info.
+Se [Storybook](https://miljodir.github.io/md-components) for eksempler og mer informasjon.
 
 ```html
 <!-- Modal overlay/backdrop -->
@@ -48,7 +48,6 @@ See [Storybook](https://miljodir.github.io/md-components) for examples and more 
 
 ## Z-index
 
-This component uses z-index to place itself as the top layer in the viewport. The default z-indexes are:
-
+Komponenten bruker z-index for å plassere seg som det øverste laget i visningsområdet. Standardverdiene for z-index er:
 - `md-modal`: 900
 - `md-modal__overlay`: 800

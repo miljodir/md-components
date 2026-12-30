@@ -2,7 +2,7 @@ import { Title, Subtitle, Description, Markdown, Controls, Primary } from '@stor
 
 import React from 'react';
 import { useArgs } from 'storybook/preview-api';
-import Readme from '../../packages/css/src/chips/README.md';
+import Readme from '../../packages/css/src/chips/InputChip.md';
 import Editorial from './docs/InputChip.mdx';
 import { MdInputChip } from '../../packages/react/src/chips/MdInputChip';
 import { MdIconAccountCircle } from '../../packages/react/src/icons-material/MdIconAccountCircle';

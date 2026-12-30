@@ -6,7 +6,7 @@ import { MdPagination } from '../../packages/react/src/pagination/MdPagination';
 import Editorial from './docs/Pagination.mdx';
 
 export default {
-  title: 'Components/Pagination',
+  title: 'Komponenter/Pagination',
   component: MdPagination,
   parameters: {
     docs: {

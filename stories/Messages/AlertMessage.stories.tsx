@@ -6,7 +6,7 @@ import { MdAlertMessage } from '../../packages/react/src/messages/MdAlertMessage
 import type { Args, StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Messages/AlertMessage',
+  title: 'Meldinger/AlertMessage',
   component: MdAlertMessage,
   parameters: {
     docs: {
@@ -170,11 +170,55 @@ const Template: StoryFn<typeof MdAlertMessage> = (args: Args) => {
   return <div ref={parent}>{show && <MdAlertMessage {...args} onClose={onClick} />}</div>;
 };
 
-export const AlertMessage = Template.bind({});
-AlertMessage.args = {
+export const InfoMessage = Template.bind({});
+InfoMessage.args = {
   theme: 'info',
-  label: 'This is an alert message.',
-  description: 'This is additional description for the alert message.',
+  label: 'Info',
+  description: 'En informasjonsmelding. Nøytral i fargen.',
+  hideIcon: false,
+  closable: true,
+  fullWidth: false,
+  expandable: false,
+};
+
+export const SuccessMessage = Template.bind({});
+SuccessMessage.args = {
+  theme: 'success',
+  label: 'Suksess',
+  description: 'Bekreftelse! Dette gikk i orden. Meldingen din er nå sendt.',
+  hideIcon: false,
+  closable: true,
+  fullWidth: false,
+  expandable: false,
+};
+
+export const WarningMessage = Template.bind({});
+WarningMessage.args = {
+  theme: 'warning',
+  label: 'Advarsel',
+  description: 'Advarsel! Brukeren må være obs på noe viktig.',
+  hideIcon: false,
+  closable: true,
+  fullWidth: false,
+  expandable: false,
+};
+
+export const ErrorMessage = Template.bind({});
+ErrorMessage.args = {
+  theme: 'error',
+  label: 'Error',
+  description: 'Feil! Noe må rettes opp.',
+  hideIcon: false,
+  closable: true,
+  fullWidth: false,
+  expandable: false,
+};
+
+export const InfoBox = Template.bind({});
+InfoBox.args = {
+  theme: 'info-box',
+  label: 'Info',
+  description: 'En informasjonsmelding. Nøytral i fargen.',
   hideIcon: false,
   closable: true,
   fullWidth: false,

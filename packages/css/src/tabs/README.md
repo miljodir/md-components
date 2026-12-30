@@ -1,10 +1,10 @@
-# Structure
+# Struktur
 
-To use the `Tabs` css in `@miljodirektoratet/md-css` as a standalone, without the accompanying React component, please use the following HTML structure. The styling for this component applies to the tab-buttons, content and what to show is up to you.
+For å bruke CSS-en for `Tabs` fra `@miljodirektoratet/md-css` som en selvstendig variant – uten den tilhørende React-komponenten – bruk følgende HTML-struktur. Stilsettingen for denne komponenten gjelder faneknappene – innhold og hva som skal vises er opp til deg.
 
-Class names and elements in brackets [] are optional-/togglable-/decorator- or state dependant classes.
+Klassenavn i hakeparenteser [] er valgfrie, togglable-/decorator- eller state-avhengige klasser.
 
-See [Storybook](https://miljodir.github.io/md-components) for examples and more info.
+Se [Storybook](https://miljodir.github.io/md-components) for eksempler og mer informasjon.
 
 ```html
 <div class="md-tabs-container [md-tabs__compact]">
@@ -56,4 +56,4 @@ See [Storybook](https://miljodir.github.io/md-components) for examples and more 
 </div>
 ```
 
-Use either `md-tabs-button__badge` or `md-tabs-button__right-icon` on a tab, not both. Add `md-tabs-button--disabled` to a regular disabled tab and `md-chip--disabled` to a disabled chip. The tab list stretches tabs to the height of the tallest tab so icons, labels and badges remain aligned.
+Bruk enten `md-tabs-button__badge` eller `md-tabs-button__right-icon` på en fane, ikke begge deler. Legg til `md-tabs-button--disabled` på en vanlig, deaktivert faneknapp, og `md-chip--disabled` på en deaktivert chip. Listen med faner strekker fanene slik at de får samme høyde som den høyeste fanen; dette sikrer at ikoner, etiketter og badges forblir på linje.

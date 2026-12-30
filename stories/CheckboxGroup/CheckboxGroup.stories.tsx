@@ -10,7 +10,7 @@ import type { MdCheckboxGroupOption } from '../../packages/react/src/formElement
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Form/Checkbox/CheckboxGroup',
+  title: 'Skjema/Checkbox/CheckboxGroup',
   component: MdCheckboxGroup,
   parameters: {
     docs: {
@@ -57,7 +57,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },    
+    },
     options: {
       type: { name: 'array', required: true },
       description: 'Array with data for radio checkboxes in group',
@@ -192,35 +192,35 @@ CheckboxGroup.args = {
   options: [
     {
       value: '1',
-      text: 'Option 1',
+      text: 'Valg 1',
     },
     {
       value: '2',
-      text: 'Option 2',
+      text: 'Valg 2',
     },
     {
       value: '3',
-      text: 'Option 3',
+      text: 'Valg 3',
     },
     {
       value: '4',
-      text: 'Option 4',
+      text: 'Valg 4',
       disabled: true,
     },
   ],
   selectedOptions: [
     {
       value: '2',
-      text: 'Option 2',
+      text: 'Valg 2',
     },
   ],
-  label: 'Example checkbox group',
+  label: 'Grupperte avkrysningsbokser',
   labels: {
     helpTextFor: 'Hjelpetekst for',
   },
   disabled: false,
   direction: 'horizontal',
-  helpText: 'This is a help text!',
+  helpText: 'Dette er en hjelpetekst',
   error: false,
   errorText: '',
   columns: 4,

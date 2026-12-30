@@ -1,6 +1,18 @@
 
 
-Stepper component. Used to display a sequence of steps in a process, allowing users to navigate through them.
+Stepper-komponenten brukes til å navigere mellom steg eller vise brukerens progresjon mellom steg, f.eks. i et skjema. 
+
+## Hvordan fungerer komponenten?
+
+Komponenten har tre states:
+
+- Active: Steget brukeren er på
+- Complete: Fullført steg
+- NextDisabled: Kommende steg
+
+Stepper bruker Slots. Kan brukes med valgfritt innhold. 
+
+
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/Stepper/docs/Stepper.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

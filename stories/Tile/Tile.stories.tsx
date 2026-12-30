@@ -1,13 +1,13 @@
 import { Title, Subtitle, Description, Markdown, Controls, Primary } from '@storybook/addon-docs/blocks';
 import React from 'react';
-import Readme from '../../packages/css/src/tile/README.md';
+import Readme from '../../packages/css/src/tile/Tile.md';
 import { MdIconBarChart } from '../../packages/react/src/icons-material/MdIconBarChart';
 import { MdTile } from '../../packages/react/src/tiles/MdTile';
 import type { Args, StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Tile.mdx';
 
 export default {
-  title: 'Components/Tiles/Tile',
+  title: 'Komponenter/Tiles/Tile',
   component: MdTile,
   parameters: {
     docs: {

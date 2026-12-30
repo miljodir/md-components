@@ -1,6 +1,50 @@
 
 
-A button component. In addition to the properties presented here, the component accepts all standard attributes of a HTML Button element.
+Knappene i designsystemet brukes til å utføre handlinger og veilede brukeren i tjenesten. De skal være tydelige, konsekvente og tilgjengelige. Her er en oversikt over når og hvordan de ulike variantene og størrelsene skal brukes.
+
+## Primærknapp (Primary)
+- Brukes for hovedhandlingen på siden, f.eks. «Send inn», «Fortsett» eller «Lagre».
+- Hver visning eller skjermbilde skal ha kun én primærknapp for å tydelig signalisere hva som er det viktigste steget for brukeren.
+
+## Sekundærknapp (Secondary)
+- Brukes for viktige, men mindre prioriterte handlinger, som f.eks. «Avbryt» eller «Forhåndsvis».
+- Kan brukes flere ganger på en side, men bør alltid plasseres i nærheten av relaterte primærknapper.
+
+## Tertiærknapp (Tertiary)
+- Brukes for supplerende eller alternative handlinger som ikke er like viktige som de primære eller sekundære knappene.
+- Kan også brukes som lenkeaktige knapper for navigasjon eller små tilleggsfunksjoner.
+
+## Advarselknapp (Error/Danger)
+- Brukes for destruktive eller irreversible handlinger, som å «Slette» eller «Avslutte».
+- Brukes kun når det er risiko for at data slettes eller brukeren mister viktig informasjon.
+
+## Deaktivert knapp (Disabled)
+- Brukes for å indikere at en handling ikke er tilgjengelig i øyeblikket (f.eks. krav om at alle felter må fylles ut før innsending). 
+- Bruk med varsomhet! Vurder heller å forklare hvorfor handlingen ikke er tilgjengelig, for å hjelpe brukeren videre.
+- En aktiv knapp som viser en feilmelding når brukeren klikker på den, gir i de fleste tilfeller en bedre brukeropplevelse.
+- Husk at disabled-knapper ikke er fokusérbare via tastatur og derfor kan hindre navigasjon for enkelte brukere.
+
+**Dersom du likevel må bruke en deaktivert knapp:**
+- Sørg for at alle brukerne dine både merker og forstår at knappen finnes, at den er deaktivert, og hvorfor. 
+- Bruk gjerne støttetekst som alltid er synlig når knappen er deaktivert.
+- Dersom det er fornuftig at knappen fortsatt kan få fokus med tastatur, eller det av andre grunner er viktig å bevare tabulatorrekkefølgen, bruk aria-disabled i stedet for disabled. Husk da å selv hindre at callback-funksjoner (for eksempel onClick) blir kjørt.
+
+## Ikoner i knapper
+Knappene kan ha ikoner plassert til venstre eller høyre for teksten:
+- Ikon til venstre: Brukes når ikonet støtter handlingen og tydeliggjør formålet.
+- Ikon til høyre: Brukes for å vise retning eller bevegelse, f.eks. «Neste» eller «Last ned».
+- Ikke bruk ikoner hvis de ikke tilfører verdi – knappeteksten skal alltid være tydelig alene.
+
+## Spesialvarianter
+**Icon Button**:
+Brukes når det ikke er behov for tekst, f.eks. i verktøylinjer eller som kompakte handlinger. Husk å legge til en tydelig aria-label for skjermlesere.
+
+**Icon Top Button**:
+Brukes i spesielle layout-situasjoner, som i verktøylinjer. Hold stilen konsekvent med øvrige ikoner.
+
+## Størrelser
+Knappene er laget med variable modes. Variable modes gjør det enkelt å bytte størrelse på en knapp direkte i komponenten, uten å måtte erstatte den manuelt.
+Endringer i modus oppdaterer automatisk alle relevante egenskaper som fontstørrelse, padding og marginer, og sikrer visuell og funksjonell konsistens i designsystemet. Variable modes kan justeres på den enkelte komponent eller på hele siden.
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/Button/docs/Button.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

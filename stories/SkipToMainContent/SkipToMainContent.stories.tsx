@@ -6,7 +6,7 @@ import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/SkipToMainContent.mdx';
 
 export default {
-  title: 'Components/SkipToMainContent',
+  title: 'Komponenter/SkipToMainContent',
   component: MdSkipToMainContent,
   parameters: {
     docs: {

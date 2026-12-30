@@ -8,7 +8,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Tooltip.mdx';
 
 export default {
-  title: 'Components/Tooltip',
+  title: 'Komponenter/Tooltip',
   component: MdTooltip,
   parameters: {
     docs: {

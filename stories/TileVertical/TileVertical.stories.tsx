@@ -1,13 +1,13 @@
 import { Title, Subtitle, Description, Markdown, Controls, Primary } from '@storybook/addon-docs/blocks';
 import React from 'react';
-import Readme from '../../packages/css/src/tile/README.md';
+import Readme from '../../packages/css/src/tile/TileVertical.md';
 import { MdIconBarChart } from '../../packages/react/src/icons-material/MdIconBarChart';
 import { MdTileVertical } from '../../packages/react/src/tiles/MdTileVertical';
 import type { Args, StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/TileVertical.mdx';
 
 export default {
-  title: 'Components/Tiles/TileVertical',
+  title: 'Komponenter/Tiles/TileVertical',
   component: MdTileVertical,
   parameters: {
     docs: {

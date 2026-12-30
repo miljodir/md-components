@@ -4,7 +4,7 @@ import MdPlusIcon64 from '../../../packages/react/src/icons/MdPlusIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Plus',
+  title: 'Utdatert/Ikoner/Plus',
   component: MdPlusIcon,
   parameters: {
     docs: {

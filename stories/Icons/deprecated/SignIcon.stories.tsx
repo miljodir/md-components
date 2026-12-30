@@ -4,7 +4,7 @@ import MdSignIcon from '../../../packages/react/src/icons/MdSignIcon';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Sign',
+  title: 'Utdatert/Ikoner/Sign',
   component: MdSignIcon,
   parameters: {
     docs: {

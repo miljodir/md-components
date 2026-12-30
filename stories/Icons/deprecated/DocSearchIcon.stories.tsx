@@ -5,7 +5,7 @@ import MdDocSearchIcon64 from '../../../packages/react/src/icons/MdDocSearchIcon
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/DocSearch',
+  title: 'Utdatert/Ikoner/DocSearch',
   component: MdDocSearchIcon,
   parameters: {
     docs: {

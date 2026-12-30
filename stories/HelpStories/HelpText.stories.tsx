@@ -6,7 +6,7 @@ import { MdHelpText } from '../../packages/react/src/help/MdHelpText';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/Help',
+  title: 'Komponenter/Help',
   component: MdHelpText,
   parameters: {
     docs: {
@@ -53,7 +53,7 @@ export const HelpText = HelpTextTemplate.bind({});
 HelpText.args = {
   children: (
     <div>
-      This is a helpful text, in a sweet green box. It can also contain <em>html</em>.
+      Dette er en hjelpetekst, i en grønn boks. Den kan også inneholde <em>html</em>.
     </div>
   ),
 };

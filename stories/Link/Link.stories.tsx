@@ -1,12 +1,13 @@
-import { Title, Subtitle, Description, Primary, Controls } from '@storybook/addon-docs/blocks';
+import { Title, Subtitle, Description, Markdown, Primary, Controls } from '@storybook/addon-docs/blocks';
 import React from 'react';
 import { MdIconOpenInNew } from '../../packages/react/src/icons-material/MdIconOpenInNew';
 import { MdLink } from '../../packages/react/src/link/MdLink';
+import Readme from '../../packages/css/src/link/README.md';
 import Editorial from './docs/Link.mdx';
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/Link',
+  title: 'Komponenter/Link',
   component: MdLink,
   parameters: {
     docs: {
@@ -19,6 +20,7 @@ export default {
             <Editorial />
             <Primary />
             <Controls />
+            <Markdown>{Readme.toString()}</Markdown>
           </>
         );
       },
@@ -107,13 +109,13 @@ const TemplateWithIcon: StoryFn<LinkArgs> = (args: LinkArgs) => {
 
 export const Link = Template.bind({});
 Link.args = {
-  children: 'This is a link',
+  children: 'Dette er en lenke',
   href: '#',
 };
 
 export const LinkWithIcon = TemplateWithIcon.bind({});
 LinkWithIcon.args = {
-  children: 'This is a link',
+  children: 'Dette er en lenke, med ikon',
   href: '#',
 };
 
@@ -127,7 +129,7 @@ const TemplateAsChild: StoryFn<LinkArgs> = (args: LinkArgs) => {
 
 export const LinkAsChild = TemplateAsChild.bind({});
 LinkAsChild.args = {
-  children: 'This is a link',
+  children: 'Dette er en asChild-lenke',
   asChild: true,
   asChildContent: <a href="https://example.com">Link</a>,
 };

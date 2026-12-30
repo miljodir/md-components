@@ -11,7 +11,7 @@ import type { Args, StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Stepper.mdx';
 
 export default {
-  title: 'Components/Stepper',
+  title: 'Komponenter/Stepper',
   component: MdStepper,
   parameters: {
     docs: {
@@ -141,46 +141,46 @@ export const Stepper: StoryFn<typeof MdStepper> = (args: Args) => {
       >
         <MdStep
           style={fontStyle}
-          title="Step 1"
+          title="Steg 1"
           completedContent={
             <div style={fontStyle}>
-              This is a completed step, which can be shown differently if the &quot;completedContent&quot; prop is
-              provided.
+              Dette er et fullført steg, som kan vises annerledes dersom &quot;completedContent&quot;-egenskapen er
+              angitt.
             </div>
           }
         >
           <div style={stepContentStyle}>
-            This is a step.
+            <p>Dette er innholdet i steg 1, et MdStep. Det kan inneholde hva som helst &ndash; tekst eller HTML.</p>
             <MdButton rightIcon={<MdIconChevronForward />} onClick={nextStep}>
-              Go to step 2
+              Gå til steg 2
             </MdButton>
           </div>
         </MdStep>
         <MdStep
-          title="Step 2"
+          title="Steg 2"
           style={fontStyle}
           completedContent={
-            <div style={fontStyle}>This is what Step 2 looks like when completed, this is completely customizable!</div>
+            <div style={fontStyle}>Slik ser steg 2 ut når det er fullført. Det kan tilpasses helt etter behov.</div>
           }
         >
           <div style={stepContentStyle}>
-            This is the content of a MdStep. It can contain anything you want, text or HTML.
-            <p>Here is a paragraph!</p>
+            Dette er innholdet i et MdStep. Det kan inneholde hva som helst &ndash; tekst eller HTML.
+            <p>Her er et tekstavsnitt!</p>
             <div style={buttonStyle}>
               <MdButton onClick={prevStep} theme="secondary">
-                Previous
+                Tilbake
               </MdButton>
               <MdButton rightIcon={<MdIconChevronForward />} onClick={nextStep}>
-                Go to step 3
+                Gå til steg 3
               </MdButton>
             </div>
           </div>
         </MdStep>
-        <MdStep style={fontStyle} title="Step 3">
+        <MdStep style={fontStyle} title="Steg 3">
           <div style={stepContentStyle}>
-            This is the last step in this example.
+            <p>Dette er det siste steget i dette eksempelet.</p>
             <MdButton onClick={prevStep} theme="secondary">
-              Previous
+              Tilbake
             </MdButton>
           </div>
         </MdStep>

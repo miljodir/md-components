@@ -7,7 +7,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/FileList.mdx';
 
 export default {
-  title: 'Components/FileList',
+  title: 'Komponenter/FileList',
   component: MdFileList,
   parameters: {
     docs: {

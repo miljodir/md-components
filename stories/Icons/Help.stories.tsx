@@ -7,14 +7,14 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Help',
+  title: 'Ikoner/Help',
   component: MdIconHelp,
   parameters: {
     docs: {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Help icon. Color can be inherited from parent, or set directly on the component.<br/>The filled variant can be used for hover or active states.<br/>In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconHelp, MdIconHelpFilled } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconHelp, MdIconHelpFilled } from '@miljodirektoratet/md-react'` <br/><br/> Help-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. Den fylte varianten kan brukes for hover- eller active-states. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },

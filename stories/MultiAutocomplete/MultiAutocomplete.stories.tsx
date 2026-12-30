@@ -13,7 +13,7 @@ import type {
 } from '../../packages/react/src/formElements/MdMultiAutocomplete';
 
 export default {
-  title: 'Deprecated/Form/MultiAutocomplete',
+  title: 'Utdatert/Skjema/MultiAutocomplete',
   component: MdMultiAutocomplete,
   parameters: {
     docs: {
@@ -31,8 +31,7 @@ export default {
         );
       },
       description: {
-        component:
-          "`import { MdMultiAutocomplete } from '@miljodirektoratet/md-react'`",
+        component: "`import { MdMultiAutocomplete } from '@miljodirektoratet/md-react'`",
       },
     },
   },
@@ -59,7 +58,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },      
+    },
     defaultOptions: {
       type: { name: 'array' },
       description: 'Array with data objects for default autocomplete options',

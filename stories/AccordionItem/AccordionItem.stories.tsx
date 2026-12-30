@@ -10,7 +10,7 @@ import type { MdAccordionItemProps } from '../../packages/react/src/accordion/Md
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/Accordion/AccordionItem',
+  title: 'Komponenter/Accordion/AccordionItem',
   component: MdAccordionItem,
   parameters: {
     docs: {

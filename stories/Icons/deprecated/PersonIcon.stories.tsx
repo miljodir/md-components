@@ -4,7 +4,7 @@ import MdPersonIcon64 from '../../../packages/react/src/icons/MdPersonIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Person',
+  title: 'Utdatert/Ikoner/Person',
   component: MdPersonIcon,
   parameters: {
     docs: {

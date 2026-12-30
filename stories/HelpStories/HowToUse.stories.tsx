@@ -3,12 +3,13 @@ import { Title, Subtitle, Description, Markdown, Primary, Controls } from '@stor
 import React from 'react';
 import { useArgs } from 'storybook/preview-api';
 import Readme from '../../packages/css/src/help/README.md';
+import Editorial from './docs/HelpStories.mdx';
 import { MdHelpButton } from '../../packages/react/src/help/MdHelpButton';
 import { MdHelpText } from '../../packages/react/src/help/MdHelpText';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/Help',
+  title: 'Komponenter/Help',
   component: MdHelpButton,
   parameters: {
     docs: {
@@ -18,6 +19,7 @@ export default {
             <Title />
             <Subtitle />
             <Description />
+            <Editorial />
             <Primary />
             <Controls />
             <Markdown>{Readme.toString()}</Markdown>
@@ -27,7 +29,7 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Example of how to use MdHelpButton and MdHelpText to toggle help text.<br/><br/>`import { MdHelpButton } from '@miljodirektoratet/md-react'`",
+          "`import { MdHelpButton } from '@miljodirektoratet/md-react'`",
       },
     },
   },
@@ -83,7 +85,7 @@ const Template = (args: Args) => {
   return (
     <div>
       <div style={{ display: 'flex', marginBottom: '.45em', fontFamily: 'Open sans' }}>
-        <div style={{ marginRight: '0.5em' }}>Click icon to toggle</div>
+        <div style={{ marginRight: '0.5em' }}>Trykk på hjelpeikonet (?) for å vise/skjule hjelpeteksten.</div>
         <MdHelpButton
           expanded={args.expanded}
           hideArrow={args.hideArrow}
@@ -105,7 +107,7 @@ const Template = (args: Args) => {
 
 export const HelpButtonAndText = Template.bind({});
 HelpButtonAndText.args = {
-  children: 'This is a help text, which is toggled by clicking the help icon',
+  children: 'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet.',
   expanded: false,
   hideArrow: false,
 };

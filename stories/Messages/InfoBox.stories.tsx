@@ -6,7 +6,7 @@ import { MdInfoBox } from '../../packages/react/src/messages/MdInfoBox';
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Messages/InfoBox',
+  title: 'Meldinger/InfoBox',
   component: MdInfoBox,
   parameters: {
     docs: {
@@ -79,7 +79,7 @@ const Template: StoryFn<typeof MdInfoBox> = args => {
 
 export const InfoBox = Template.bind({});
 InfoBox.args = {
-  label: 'This is a short info text.',
+  label: 'Dette er en kort infotekst.',
   hideIcon: false,
   fullWidth: false,
 };

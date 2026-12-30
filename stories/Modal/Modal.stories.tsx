@@ -10,7 +10,7 @@ import type { Args, StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Modal.mdx';
 
 export default {
-  title: 'Components/Modal',
+  title: 'Komponenter/Modal',
   component: MdModal,
   parameters: {
     docs: {
@@ -167,7 +167,7 @@ const Template: StoryFn<typeof MdModal> = (args: Args) => {
   };
 
   return (
-    <div style={{ minHeight: '300px' }}>
+    <div>
       <MdButton
         onClick={() => {
           openModal();
@@ -233,7 +233,7 @@ const Template: StoryFn<typeof MdModal> = (args: Args) => {
 export const Modal = Template.bind({});
 Modal.args = {
   open: false,
-  heading: 'Modal title',
+  heading: 'Modal tittel',
   headingIcon: false,
   error: false,
   closeOnOutsideClick: true,

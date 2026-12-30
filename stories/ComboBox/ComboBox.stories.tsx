@@ -3,14 +3,13 @@ import { Title, Subtitle, Description, Controls, Primary, Markdown } from '@stor
 import React from 'react';
 import { useArgs } from 'storybook/preview-api';
 import Readme from '../../packages/css/src/formElements/combobox/README.md';
+import Editorial from './docs/ComboBox.mdx';
 import MdComboBox from '../../packages/react/src/formElements/MdComboBox';
 import MdIconCalendarMonth from '../../packages/react/src/icons-material/MdIconCalendarMonth';
-import MdIconSearch from '../../packages/react/src/icons-material/MdIconSearch';
 import type { Args } from '@storybook/react-webpack5';
-import Editorial from './docs/ComboBox.mdx';
 
 export default {
-  title: 'Form/Combobox',
+  title: 'Skjema/Combobox',
   component: MdComboBox,
   parameters: {
     docs: {
@@ -30,11 +29,23 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "A component for combobox.<br/>Can handle single or mulitple selections. For single selection set `value` to a string, for multiselect, set `value` to an array of strings.<br/><br/>`import { MdComboBox } from '@miljodirektoratet/md-react'`",
+          "`import { MdComboBox } from '@miljodirektoratet/md-react'`",
       },
     },
   },
   argTypes: {
+    prefixIcon: {
+      type: { name: 'ReactNode' },
+      description:
+        'Prefix icon to apply before the input field. If no icon is set, the default search icon will be used. If `hidePrefixIcon` is set to `true`, no icon will be rendered.',
+      table: {
+        defaultValue: { summary: 'null' },
+        type: {
+          summary: 'DomElement | image | ReactNode',
+        },
+      },
+      control: { type: 'boolean' },
+    },
     options: {
       type: { name: 'array', required: true },
       description: 'Array with data objects for select options',
@@ -95,7 +106,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },     
+    },
     disabled: {
       type: { name: 'boolean' },
       description: 'Is the Combobox disabled?',
@@ -233,6 +244,7 @@ const Template = (args: Args) => {
         {...args}
         value={args.value}
         options={args.options}
+        prefixIcon={args.prefixIcon ? <MdIconCalendarMonth /> : null}
         onSelectOption={values => {
           handleSelect(values);
         }}
@@ -247,12 +259,12 @@ export const Single = Template.bind({});
 
 Multi.args = {
   options: [
-    { value: 'optionA', text: 'A option' },
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionC', text: 'Et valg' },
+    { value: 'optionA', text: 'Valg A' },
+    { value: 'optionB', text: 'Valg B' },
+    { value: 'optionC', text: 'Valg C' },
     { value: 'optionD', text: 'Et annet valg som er litt langt' },
   ],
-  value: ['optionA', 'optionC'],
+  value: ['optionA', 'optionD'],
   onSelectOption: () => {},
   defaultOptions: [],
   label: 'Label',
@@ -260,12 +272,13 @@ Multi.args = {
     helpTextFor: 'Hjelpetekst for',
     reset: 'Nullstill',
     openClose: 'Åpne/Lukke',
-  },    
+  },
   disabled: false,
   mode: 'medium',
-  helpText: 'This is a help text',
-  supportText: 'This is a support text',
-  prefixIcon: <MdIconSearch />,
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
+  supportText: 'Dette er en hjelpetekst',
+  prefixIcon: true,
   errorText: '',
   error: false,
   hidePrefixIcon: false,
@@ -275,25 +288,24 @@ Multi.args = {
 
 Single.args = {
   options: [
-    { value: 'optionA', text: 'A option' },
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionC', text: 'Et valg' },
+    { value: 'optionA', text: 'Valg A' },
+    { value: 'optionB', text: 'Valg B' },
+    { value: 'optionC', text: 'Valg C' },
     { value: 'optionD', text: 'Et annet valg som er litt langt' },
   ],
   value: 'optionA',
   onSelectOption: () => {},
-  defaultOptions: [
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionD', text: 'Et annet valg som er litt langt' },
-  ],
+  defaultOptions: [],
   label: 'Label',
   disabled: false,
   mode: 'medium',
-  helpText: 'This is a help text',
-  supportText: 'This is a support text',
-  prefixIcon: <MdIconCalendarMonth />,
-  errorText: 'This is an example of an error text',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
+  supportText: 'Dette er en hjelpetekst.',
+  prefixIcon: true,
+  errorText: 'Feilmelding med forklaring og løsning.',
   error: true,
+  hidePrefixIcon: false,
   allowReset: true,
   flip: false,
 };

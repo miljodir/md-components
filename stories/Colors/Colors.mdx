@@ -28,7 +28,7 @@ export const CopyButton = ({ text, code }) => {
 };
 
 <Meta
-  title="Introduction/Colors, typography & tokens/Colors"
+  title="Introduksjon/Farger, typografi og tokens/Farger"
   parameters={{
     viewMode: 'docs',
     previewTabs: {
@@ -62,13 +62,34 @@ export const CopyButton = ({ text, code }) => {
 </div>
 
 <div className="color-page-wrapper">
-# Colors
+# Farger
 
-This is the main color pallette for the design system.
+Se gjerne [Miljødirektoratets designmanual](https://design.miljodirektoratet.no/profilbank/miljodirektoratet/designmanual/) for mer info.
+
+## Primærfarge
+Primærfargen er definert i designmanualen som Sjøgrønn Mørk. Dette tilsvarer Green 10.
+
+## Tekstfarge
+Hovedfargen for bruk på tekst er #222222 (Grey 7). Gradientene brukes på diverse elementer som f.eks. ikoner og linjer. 
+
+## Varslingsfarger (Altert colors)
+Varslingsfargene skal <strong>kun</strong> benyttes i forbindelse med varsler og statuser.
+
+## Konstrast
+Kontrast er målt i skala , og definert i WCAG-krav. AA er nåværende gjeldende krav for kontrast, og forholdet mellom bakgrunn og forgrunn skal ha en kontrast på minimum: 
+- Normal tekst:
+  - AA: 4.5:1 
+  - AAA: 7:1 
+- Stor tekst:
+  - AA: 3:1 
+  - AAA: 4.5:1
+
+## Fargepalett
+Hovedfargepaletten for designsystemet. 
 
 <div className="color-container" style={{ marginBottom: '2rem' }}>
   <div className="color-container__colors">
-    <h2 id="primary-colors">Green colors</h2>
+    <h3 id="primary-colors">Grønnfarger</h3>
     <div>
       <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-green-13)' }}>
         <div>Green 13</div>
@@ -122,7 +143,7 @@ This is the main color pallette for the design system.
     </div>
   </div>
   <div className="color-container__colors">
-    <h2 id="primary-colors-2" className="hidden-sm"></h2>
+    <h3 id="primary-colors-2" className="hidden-sm"> </h3>
     <div>
       <div className="color-box text-black" style={{ backgroundColor: 'var(--md-color-green-6)' }}>
         <div>Green 6</div>
@@ -172,7 +193,7 @@ This is the main color pallette for the design system.
 
 <div className="color-container" style={{ marginBottom: '2rem' }}>
   <div className="color-container__colors">
-    <h2 id="secondary-colors">Beige colors</h2>
+    <h3 id="secondary-colors">Beige farger</h3>
     <div>
       <div className="color-box text-black" style={{ backgroundColor: 'var(--md-color-beige-7)' }}>
         <div>Beige 7</div>
@@ -229,7 +250,7 @@ This is the main color pallette for the design system.
 
 <div className="color-container" style={{ marginBottom: '2rem' }}>
   <div className="color-container__colors">
-    <h2 id="grey-colors">Grey colors</h2>
+    <h3 id="grey-colors">Gråfarger</h3>
     <div>
       <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-grey-7)' }}>
         <div>Grey 7</div>
@@ -293,7 +314,7 @@ This is the main color pallette for the design system.
 
 <div className="color-container" style={{ marginBottom: '2rem' }}>
   <div className="color-container__colors">
-    <h2 id="tertiary-colors">Tertiary colors</h2>
+    <h3 id="tertiary-colors">Tertiærfarger</h3>
     <div>
       <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-tertiary-pink-dark)' }}>
         <div>Pink dark</div>
@@ -344,9 +365,9 @@ This is the main color pallette for the design system.
 
   <div className="color-container" style={{ marginBottom: '2rem' }}>
     <div className="color-container__colors">
-      <h2 id="attention-colors">Attention colors</h2>
+      <h3 id="attention-colors">Oppmerksomhetsfarger (Attention)</h3>
 
-      <h3>Warning</h3>
+      <h4>Advarsel (Warning)</h4>
       <div style={{ marginBottom: '1rem' }}>
         <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-attention-warning-8)' }}>
           <div>Warning 8</div>
@@ -406,7 +427,7 @@ This is the main color pallette for the design system.
         </div>
       </div>
 
-      <h3>Error</h3>
+      <h4>Feil (Error)</h4>
       <div style={{ marginBottom: '1rem' }}>
         <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-attention-error-8)' }}>
           <div>Error 8</div>
@@ -466,7 +487,7 @@ This is the main color pallette for the design system.
         </div>
       </div>
 
-      <h3>Success</h3>
+      <h4>Bekreftelse (Success)</h4>
       <div style={{ marginBottom: '1rem' }}>
         <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-attention-success-8)' }}>
           <div>Success 8</div>
@@ -526,7 +547,7 @@ This is the main color pallette for the design system.
         </div>
       </div>
 
-      <h3>Info</h3>
+      <h4>Info</h4>
       <div style={{ marginBottom: '1rem' }}>
         <div className="color-box text-white" style={{ backgroundColor: 'var(--md-color-attention-info-8)' }}>
           <div>Info 8</div>
@@ -586,7 +607,7 @@ This is the main color pallette for the design system.
         </div>
       </div>
 
-      <h3>White</h3>
+      <h4>Hvit</h4>
       <div style={{ marginBottom: '1rem' }}>
         <div className="color-box text-black" style={{ backgroundColor: 'var(--md-color-attention-white)' }}>
           <div>Attention White</div>
@@ -602,7 +623,7 @@ This is the main color pallette for the design system.
 
   <div className='color-container'>
     <div style={{ width: '100%' }}>
-      <h2>Exposed CSS color variables</h2>
+      <h3>CSS-fargevariabler</h3>
       <pre>
         <code>
           ```css

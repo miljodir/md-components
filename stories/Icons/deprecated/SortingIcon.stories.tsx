@@ -6,7 +6,7 @@ import MdSortingIcon64 from '../../../packages/react/src/icons/MdSortingIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Sorting',
+  title: 'Utdatert/Ikoner/Sorting',
   component: MdSortingIcon,
   parameters: {
     docs: {

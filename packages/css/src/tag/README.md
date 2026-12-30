@@ -1,10 +1,10 @@
-# Structure
+# Struktur
 
-To use the `Tag` css in `@miljodirektoratet/md-css` as a standalone, without the accompanying React component, please use the following HTML structure.
+For å bruke CSS-en for `Tag` fra `@miljodirektoratet/md-css` som en selvstendig variant – uten den tilhørende React-komponenten – bruk følgende HTML-struktur.
 
-Class names in brackets [] are optional-/togglable-/decorator- or state dependant classes.
+Klassenavn i hakeparenteser [] er valgfrie, togglable-/decorator- eller state-avhengige klasser.
 
-See [Storybook](https://miljodir.github.io/md-components) for examples and more info.
+Se [Storybook](https://miljodir.github.io/md-components) for eksempler og mer informasjon.
 
 ```html
 <div class="md-tag [md-tag-theme--primary, md-tag-theme--secondary, md-tag-theme--success, md-tag-theme--warning, md-tag-theme--info, md-tag-theme--error,  md-tag-type--base, md-tag-type--light, md-tag-type--outline]">

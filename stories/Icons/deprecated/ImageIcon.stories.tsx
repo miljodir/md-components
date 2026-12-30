@@ -5,7 +5,7 @@ import MdImageIcon64 from '../../../packages/react/src/icons/MdImageIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Image',
+  title: 'Utdatert/Ikoner/Image',
   component: MdImageIcon,
   parameters: {
     docs: {

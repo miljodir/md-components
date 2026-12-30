@@ -8,7 +8,7 @@ import type { MdToggleProps } from '../../packages/react/src/toggle/MdToggle';
 import Editorial from './docs/Toggle.mdx';
 
 export default {
-  title: 'Components/Toggle',
+  title: 'Komponenter/Toggle',
   component: MdToggle,
   parameters: {
     docs: {
@@ -75,16 +75,6 @@ export default {
       },
       control: { type: 'boolean' },
     },
-    error: {
-      description: 'Does toggle contain an error?',
-      table: {
-        defaultValue: { summary: 'false' },
-        type: {
-          summary: 'boolean',
-        },
-      },
-      control: { type: 'boolean' },
-    },    
     disabled: {
       description: 'Is the toggle disabled?',
       table: {

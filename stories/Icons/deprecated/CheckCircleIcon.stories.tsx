@@ -5,7 +5,7 @@ import MdCheckCircleIcon64 from '../../../packages/react/src/icons/MdCheckCircle
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/CheckCircle',
+  title: 'Utdatert/Ikoner/CheckCircle',
   component: MdCheckCircleIcon,
   parameters: {
     docs: {

@@ -1,10 +1,10 @@
-# Structure
+# Struktur
 
-To use the `MdComboBoxGrouped` CSS in `@miljodirektoratet/md-css` as a standalone, without the accompanying React component, please use the following HTML structure. Note that this component is built on [Ariakit combobox](https://ariakit.org/components/combobox), so implementing it outside React may be challenging due to the complex accessibility behavior it provides.
+For å bruke CSS-en for `MdComboBoxGrouped` fra `@miljodirektoratet/md-css` som en selvstendig variant – uten den tilhørende React-komponenten – bruk følgende HTML-struktur. Merk at denne komponenten er bygget på [Ariakit combobox](https://ariakit.org/components/combobox), så å implementere den utenfor React kan være utfordrende på grunn av den komplekse funksjonaliteten knyttet til tilgjengelighet. 
 
-Class names in brackets [] are optional-/togglable-/decorator- or state-dependent classes.
+Klassenavn i hakeparenteser [] er valgfrie, togglable-/decorator- eller state-avhengige klasser.
 
-See [Storybook](https://miljodir.github.io/md-components) for examples and more info.
+Se [Storybook](https://miljodir.github.io/md-components) for eksempler og mer informasjon.
 
 ```html
 <div class="md-combobox md-combobox--[large|medium|small] [md-combobox--has-error]">
@@ -75,13 +75,12 @@ See [Storybook](https://miljodir.github.io/md-components) for examples and more 
 </div>
 ```
 
-## Accessibility Notes
+## Tilgjengelighet
 
-The MdComboBoxGrouped component uses Ariakit's ComboBox component, which handles numerous accessibility attributes, including:
+MdComboBoxGrouped-komponenten bruker Ariakits ComboBox-komponent, som håndterer flere tilgjengelighetsattributter, blant annet:
+- Tastaturnavigasjon
+- Fokushåndtering
+- Varsler fra skjermlesere
+- Korrekte ARIA-roller og -attributter (`aria-activedescendant`, `aria-controls`, `aria-expanded`, osv.)
 
-- Proper ARIA roles and attributes
-- Keyboard navigation
-- Focus management
-- Screen reader announcements
-
-When implementing this outside of React, you'll need to handle these accessibility concerns manually. The library automatically manages attributes like `aria-activedescendant`, `aria-controls`, `aria-expanded`, etc. ```
+Ved implementering av komponenten utenfor React må disse tilgjengelighetshensynene håndteres manuelt.

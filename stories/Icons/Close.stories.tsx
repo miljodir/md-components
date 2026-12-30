@@ -6,14 +6,14 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Close',
+  title: 'Ikoner/Close',
   component: MdIconClose,
   parameters: {
     docs: {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Close icon. Color can be inherited from parent, or set directly on the component. In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconClose } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconClose } from '@miljodirektoratet/md-react'` <br/><br/> Close-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },

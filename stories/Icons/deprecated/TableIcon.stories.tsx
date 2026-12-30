@@ -4,7 +4,7 @@ import MdTableIcon from '../../../packages/react/src/icons/MdTableIcon';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Table',
+  title: 'Utdatert/Ikoner/Table',
   component: MdTableIcon,
   parameters: {
     docs: {

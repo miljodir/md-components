@@ -8,7 +8,7 @@ import type { MdRadioButtonProps } from '../../packages/react/src/formElements/M
 import Editorial from './docs/RadioButton.mdx';
 
 export default {
-  title: 'Form/Radio/RadioButton',
+  title: 'Skjema/Radio/RadioButton',
   component: MdRadioButton,
   parameters: {
     docs: {
@@ -108,7 +108,7 @@ const Template = (args: MdRadioButtonProps) => {
 
 export const RadioButton = Template.bind({});
 RadioButton.args = {
-  label: 'Example radio button',
+  label: 'Radio button',
   id: 'radiobutton_id',
   checked: true,
   value: 'radio_value',

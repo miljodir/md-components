@@ -5,7 +5,7 @@ import MdPanIcon64 from '../../../packages/react/src/icons/MdPanIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Pan',
+  title: 'Utdatert/Ikoner/Pan',
   component: MdPanIcon,
   parameters: {
     docs: {

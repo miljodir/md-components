@@ -8,7 +8,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 import Editorial from './docs/Divider.mdx';
 
 export default {
-  title: 'Components/Divider',
+  title: 'Komponenter/Divider',
   component: MdDivider,
   parameters: {
     docs: {

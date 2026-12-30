@@ -6,7 +6,7 @@ import Editorial from './docs/LoadingSpinner.mdx';
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Components/LoadingSpinner',
+  title: 'Komponenter/LoadingSpinner',
   component: MdLoadingSpinner,
   parameters: {
     docs: {

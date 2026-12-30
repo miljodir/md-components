@@ -5,7 +5,7 @@ import MdCancelIcon64 from '../../../packages/react/src/icons/MdCancelIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Cancel',
+  title: 'Utdatert/Ikoner/Cancel',
   component: MdCancelIcon,
   parameters: {
     docs: {

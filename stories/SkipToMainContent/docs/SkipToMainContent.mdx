@@ -1,8 +1,19 @@
 
 
-A component for skip to main content.
+SkipToMainContent-komponenten brukes for å gjøre nettsider mer tilgjengelige for brukere som navigerer med tastatur. 
+Den gjør det mulig å hoppe direkte til hovedinnholdet på siden, uten å måtte tabbe gjennom toppmeny og andre navigasjonselementer først.
 
-To be used as the first focusable element on a page, so users can skip to the main content of the page. Should only be used as the very first element on a page.
+## Når skal komponenten brukes?
+Brukere som navigerer med tastaturet, for eksempel ved hjelp av Tab-tasten, må ofte tabbe seg forbi mange lenker og knapper før de kommer til innholdet de er ute etter. Med SkipToMainContent kan de hoppe rett til hovedinnholdet.
+Dette er spesielt nyttig på sider med mange lenker eller elementer i toppen, og er derfor et krav i de fleste faste sidemaler.
+
+Som tommelfingerregel bør du inkludere en SkipToMainContent hvis det er fem eller flere tab-stopp før hovedinnholdet. Dersom veien frem til innholdet er kort og oversiktlig, kan det være unødvendig å legge til en ekstra knapp.
+
+
+## Hvordan fungerer komponenten?
+SkipToMainContent skal være det første elementet som får fokus når man begynner å navigere med tastaturet.
+Den skal være synlig når den får fokus, og dytte innholdet på siden ned slik at brukeren ser den tydelig.
+Når brukeren tabber videre, skal komponenten forsvinne igjen.
 
 <p style={{ textAlign: "right", marginTop: "0.75rem", marginBottom: 0 }}>
   <a href="https://github.com/miljodir/md-components/edit/main/stories/SkipToMainContent/docs/SkipToMainContent.mdx" target="_blank" rel="noreferrer" aria-label="Edit this documentation on GitHub" style={{ display: "inline-flex", alignItems: "center", opacity: 0.55, textDecoration: "none" }}>

@@ -7,7 +7,7 @@ import MdCommentIcon64 from '../../../packages/react/src/icons/MdCommentIcon64';
 import type { Args } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Deprecated/Icons/Comment',
+  title: 'Utdatert/Ikoner/Comment',
   component: MdCommentIcon,
   parameters: {
     docs: {
